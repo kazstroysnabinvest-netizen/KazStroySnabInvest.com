@@ -1,0 +1,6341 @@
+{
+  "_comment": "Каталог сгенерирован из Каталог.pdf. Поле image — ссылка на фото (необязательно: без фото карточка показывается без рамки).",
+  "categories": [
+    {
+      "id": "c01",
+      "name": {
+        "ru": "Инертные материалы",
+        "kk": "Инертті материалдар"
+      },
+      "items": [
+        {
+          "id": "c01-001",
+          "name": {
+            "ru": "Песок строительный",
+            "kk": "Құрылыс құмы"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.6QJpO3jIEJ_hTik2Mj9ccwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c01-002",
+          "name": {
+            "ru": "Песок карьерный",
+            "kk": "Карьер құмы"
+          },
+          "image": "https://stroj-zavod.ru/image/cache/catalog/produkts/pesok-karerny-1000x1000-product_popup.JPG"
+        },
+        {
+          "id": "c01-003",
+          "name": {
+            "ru": "Песок речной",
+            "kk": "Өзен құмы"
+          },
+          "image": "https://msk-nerud.ru/upload/iblock/559/_-_-_-_559_450_.jpg"
+        },
+        {
+          "id": "c01-004",
+          "name": {
+            "ru": "Песок мытый",
+            "kk": "Жуылған құм"
+          },
+          "image": "https://th.bing.com/th/id/OIP.MlcSo-7GH7TSp-Pia-xftQHaE8?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c01-005",
+          "name": {
+            "ru": "Песок сеяный",
+            "kk": "Електен өткізілген құм"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.I8NxgJ9wmhRYuy_Kgr8C0wHaHm?r=0&w=780&h=800&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c01-006",
+          "name": {
+            "ru": "Щебень",
+            "kk": "Қиыршық тас"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.Ryf3GVWS0YTHKO6R2NPO6QHaJI?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c01-007",
+          "name": {
+            "ru": "Гравий",
+            "kk": "Малтатас"
+          },
+          "image": "https://perevalka-39.ru/wp-content/uploads/2023/05/DSC_6071-scaled.jpg"
+        },
+        {
+          "id": "c01-008",
+          "name": {
+            "ru": "Галька",
+            "kk": "Домалақ тас"
+          },
+          "image": "https://th.bing.com/th/id/R.80120ebf3071491fe2bf56f5863d6661?rik=2l4jK%2blJwst4tQ&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c01-009",
+          "name": {
+            "ru": "ПГС",
+            "kk": "ҚМҚ (құм-малтатас қоспасы)"
+          },
+          "image": "https://sbeton.com/wp-content/uploads/2024/01/pgs-big-v2.webp"
+        },
+        {
+          "id": "c01-010",
+          "name": {
+            "ru": "ЩПС",
+            "kk": "ҚҚҚ (қиыршық тас-құм қоспасы)"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.lGrvQmDfJm2Ohll73FzskAHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c01-011",
+          "name": {
+            "ru": "Отсев дробления",
+            "kk": "Ұсақтау елінділігі"
+          },
+          "image": "https://gruenstadt.ru/wp-content/uploads/otsev.webp"
+        },
+        {
+          "id": "c01-012",
+          "name": {
+            "ru": "Каменная крошка",
+            "kk": "Тас үгіндісі"
+          },
+          "image": "https://stonetent.ru/upload/iblock/0f8/7dzqis6l79x3ut898japv2dysvfucnkj.jpg"
+        },
+        {
+          "id": "c01-013",
+          "name": {
+            "ru": "Керамзит",
+            "kk": "Керамзит"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.0dCw0TU9y1Z-8dxdJnTIEgHaHa?r=0&w=2048&h=2048&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c01-014",
+          "name": {
+            "ru": "Скальный грунт",
+            "kk": "Жартасты грунт"
+          },
+          "image": "https://media.istockphoto.com/id/1169340669/photo/gravel-coarse-gravel-and-stones-as-backgrounds-or-patterns.jpg?s=1024x1024&w=is&k=20&c=vSpD-Q3kB_uqtCJLvdW-pgE3EZT77Jf6CYq4KZn1pho="
+        },
+        {
+          "id": "c01-015",
+          "name": {
+            "ru": "Супесь",
+            "kk": "Құмдауыт"
+          },
+          "image": "https://stroyform-nn.ru/img/42567189.jpg"
+        },
+        {
+          "id": "c01-016",
+          "name": {
+            "ru": "Суглинок",
+            "kk": "Саздауыт"
+          },
+          "image": "https://avatars.dzeninfra.ru/get-zen_doc/3502647/pub_60fa8d5fd2964f52a0dd98fb_60fa91910c3a1968a62d0732/scale_1200"
+        },
+        {
+          "id": "c01-017",
+          "name": {
+            "ru": "Глина",
+            "kk": "Саз"
+          },
+          "image": "https://static.insales-cdn.com/images/products/1/2761/425028297/large_199927-2.jpeg"
+        },
+        {
+          "id": "c01-018",
+          "name": {
+            "ru": "Чернозём",
+            "kk": "Қара топырақ"
+          },
+          "image": "https://1zoom.club/uploads/posts/2023-03/1678613263_1zoom-club-p-vidi-pochvi-chernozem-73.jpg"
+        },
+        {
+          "id": "c01-019",
+          "name": {
+            "ru": "Плодородный грунт",
+            "kk": "Құнарлы топырақ"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.4L8DFaxREtMFqdXCjIrXdgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c01-020",
+          "name": {
+            "ru": "Геоматериалы для отсыпки",
+            "kk": "Үюге арналған геоматериалдар"
+          },
+          "image": "https://geo-market.ru/upload/iblock/e07/ijm25fqow7wmv3yzv79m5i0eq5s02xj3.png"
+        }
+      ],
+      "image": "https://tse1.explicit.bing.net/th/id/OIP.6QJpO3jIEJ_hTik2Mj9ccwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c02",
+      "name": {
+        "ru": "Цемент и вяжущие материалы",
+        "kk": "Цемент және байланыстырғыш материалдар"
+      },
+      "items": [
+        {
+          "id": "c02-001",
+          "name": {
+            "ru": "Цемент портландцемент",
+            "kk": "Портландцемент"
+          },
+          "image": "https://th.bing.com/th/id/R.02e88273655b43929b1c29d4fe9ce844?rik=pUTM%2b0L8Kj8KhA&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c02-002",
+          "name": {
+            "ru": "Цемент сульфатостойкий",
+            "kk": "Сульфатқа төзімді цемент"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.lfUcYL7hJcQ7smvD12cImwHaFQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c02-003",
+          "name": {
+            "ru": "Цемент быстротвердеющий",
+            "kk": "Тез қататын цемент"
+          },
+          "image": "https://udarnik.spb.ru/images/new_articles/646.jpg"
+        },
+        {
+          "id": "c02-004",
+          "name": {
+            "ru": "Белый цемент",
+            "kk": "Ақ цемент"
+          },
+          "image": "https://i.etsystatic.com/35696385/r/il/2750ce/6841034143/il_1080xN.6841034143_l9jw.jpg"
+        },
+        {
+          "id": "c02-005",
+          "name": {
+            "ru": "Глинозёмистый цемент",
+            "kk": "Глинозёмді цемент"
+          },
+          "image": "https://a.allegroimg.com/s720/11f427/8368502147d088da74fe92d93b95/Lepsza-ziemia-MACZKA-BAZALTOWA-nawoz-roze-slimaki-EKO-hydroponika-PYL-1-kg"
+        },
+        {
+          "id": "c02-100",
+          "name": {
+            "ru": "Цемент ПЦ 400 (М400)",
+            "kk": "ПЦ 400 (М400) цементі"
+          },
+          "image": "https://www.hcvolga.com/content/files/catalog1/m400_1569397518.png"
+        },
+        {
+          "id": "c02-101",
+          "name": {
+            "ru": "Цемент ПЦ 500 (М500)",
+            "kk": "ПЦ 500 (М500) цементі"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/c_pad/q_auto/f_auto/w_1000/h_1000/v1753349500/lmcode/I4p8Fsfj7E-kp1E-kfVSEw/89436655.jpg"
+        },
+        {
+          "id": "c02-102",
+          "name": {
+            "ru": "Цемент ЦЕМ I 42,5Н"
+          }
+        },
+        {
+          "id": "c02-103",
+          "name": {
+            "ru": "Цемент ЦЕМ II 32,5Н"
+          }
+        },
+        {
+          "id": "c02-104",
+          "name": {
+            "ru": "Шлакопортландцемент"
+          }
+        },
+        {
+          "id": "c02-105",
+          "name": {
+            "ru": "Пуццолановый цемент"
+          }
+        },
+        {
+          "id": "c02-106",
+          "name": {
+            "ru": "Тампонажный цемент"
+          }
+        },
+        {
+          "id": "c02-107",
+          "name": {
+            "ru": "Расширяющийся цемент"
+          }
+        },
+        {
+          "id": "c02-108",
+          "name": {
+            "ru": "Цветной цемент"
+          }
+        },
+        {
+          "id": "c02-109",
+          "name": {
+            "ru": "Цемент в мешках (50 кг)"
+          }
+        },
+        {
+          "id": "c02-110",
+          "name": {
+            "ru": "Цемент навалом (цементовоз)"
+          }
+        },
+        {
+          "id": "c02-006",
+          "name": {
+            "ru": "Известь строительная",
+            "kk": "Құрылыс әгі"
+          },
+          "image": "https://i.etsystatic.com/5277747/r/il/07c84a/6990724647/il_fullxfull.6990724647_g5b7.jpg"
+        },
+        {
+          "id": "c02-007",
+          "name": {
+            "ru": "Гипс строительный",
+            "kk": "Құрылыс гипсі"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.veiMSvMe5rT5np3LdMuHPQHaEF?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c02-008",
+          "name": {
+            "ru": "Ангидрит",
+            "kk": "Ангидрит"
+          },
+          "image": "https://kamni.ws/wp-content/uploads/2020/09/1809a-82.jpg"
+        },
+        {
+          "id": "c02-009",
+          "name": {
+            "ru": "Жидкое стекло",
+            "kk": "Сұйық шыны"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.d9-oTdYOWWAHSUcoteGFcQHaD4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c02-010",
+          "name": {
+            "ru": "Магнезиальные вяжущие",
+            "kk": "Магнезиалды тұтқыр заттар"
+          },
+          "image": "https://image.made-in-china.com/202f0j00ipZoMkdFPmrv/High-Quality-Virgin-LDPE-Resin-Qatar-LDPE-La0710-Granules.webp"
+        },
+        {
+          "id": "c02-011",
+          "name": {
+            "ru": "Минеральные добавки",
+            "kk": "Минералды қоспалар"
+          },
+          "image": "https://stroit.ru/wp-content/uploads/2019/10/beton.jpg"
+        },
+        {
+          "id": "c02-012",
+          "name": {
+            "ru": "Микрокремнезём",
+            "kk": "Микрокремнезём"
+          },
+          "image": "https://image.made-in-china.com/202f0j00MbOvyjJgdnkc/High-Quality-Super-Conductive-Carbon-Black-Powder-for-Lithium-Battery-Material.webp"
+        },
+        {
+          "id": "c02-013",
+          "name": {
+            "ru": "Зола-унос",
+            "kk": "Ұшпа күл"
+          },
+          "image": "https://static.tildacdn.com/tild3637-3166-4237-a137-373336323463/--.png"
+        },
+        {
+          "id": "c02-014",
+          "name": {
+            "ru": "Шлаковые добавки",
+            "kk": "Қож қоспалары"
+          },
+          "image": "https://t3.ftcdn.net/jpg/05/11/79/62/360_F_511796298_TIBiGdVLt886Gm32FhsqowgyCOG0syhS.jpg"
+        }
+      ],
+      "image": "https://th.bing.com/th/id/R.02e88273655b43929b1c29d4fe9ce844?rik=pUTM%2b0L8Kj8KhA&pid=ImgRaw&r=0"
+    },
+    {
+      "id": "c03",
+      "name": {
+        "ru": "Бетон и растворы",
+        "kk": "Бетон және ерітінділер"
+      },
+      "items": [
+        {
+          "id": "c03-001",
+          "name": {
+            "ru": "Товарный бетон",
+            "kk": "Тауарлық бетон"
+          },
+          "image": "https://th.bing.com/th/id/R.22be51682631ccb882787793841f5a78?rik=xteDX63joL6wBw&riu=http%3a%2f%2fworldtranslation.org%2fuploads%2fImage%2fnews_posts%2fpreimushchestva_ispolzovaniya_16.jpg&ehk=cpK%2bpzYnE2UOtbmpz5NxNBO%2bziTTQqI79r2fzGTjPRw%3d&risl=&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c03-002",
+          "name": {
+            "ru": "Тяжёлый бетон",
+            "kk": "Ауыр бетон"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.gGigusqGi7CLclkvP1aTOgHaEC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c03-003",
+          "name": {
+            "ru": "Лёгкий бетон",
+            "kk": "Жеңіл бетон"
+          },
+          "image": "https://concrete24.ru/wp-content/uploads/beton_legkii_chto_eto.jpg"
+        },
+        {
+          "id": "c03-004",
+          "name": {
+            "ru": "Мелкозернистый бетон",
+            "kk": "Ұсақ түйіршікті бетон"
+          },
+          "image": "https://salecement.ru/wp-content/uploads/2017/05/beton-melkozernistiy.jpg"
+        },
+        {
+          "id": "c03-005",
+          "name": {
+            "ru": "Гидротехнический бетон",
+            "kk": "Гидротехникалық бетон"
+          },
+          "image": "https://cdh-inc.com/wp-content/uploads/concrete-700x411.jpg"
+        },
+        {
+          "id": "c03-006",
+          "name": {
+            "ru": "Дорожный бетон",
+            "kk": "Жол бетоны"
+          },
+          "image": "https://industrial-wood.ru/uploads/posts/2024-09/thumbs/1727378925_dorozhnyj_beton.jpg"
+        },
+        {
+          "id": "c03-007",
+          "name": {
+            "ru": "Жаростойкий бетон",
+            "kk": "Ыстыққа төзімді бетон"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.AuZa0qqfHuEMOCw0qKnxkQHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c03-008",
+          "name": {
+            "ru": "Фибробетон",
+            "kk": "Фибробетон"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.PW8-eQFmQFuTz2SIStprNAHaEz?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c03-009",
+          "name": {
+            "ru": "Полимербетон"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.Crtxmq18rX4OfT1NnL581gHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c03-010",
+          "name": {
+            "ru": "Керамзитобетон"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.K-9yjbVj794FmMEdwx-KwgHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c03-011",
+          "name": {
+            "ru": "Газобетонные смеси"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.vOoQETDgnKjZ52_UuMRT5QHaEK?r=0&w=1120&h=630&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c03-012",
+          "name": {
+            "ru": "Цементно-песчаные растворы"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.C03Wm4V2N2BspKk4jAv4PgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c03-013",
+          "name": {
+            "ru": "Кладочные растворы"
+          },
+          "image": "https://th.bing.com/th/id/OIP.-7_t8YboV71B--tbd5lv3QAAAA?w=213&h=185&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c03-014",
+          "name": {
+            "ru": "Штукатурные растворы"
+          },
+          "image": "https://gost-lab.ru/uploads/images/gosts/P_57336-2016/2.jpg"
+        },
+        {
+          "id": "c03-015",
+          "name": {
+            "ru": "Монтажные растворы"
+          },
+          "image": "https://www.vink-chemicals.com/fileadmin/_processed_/b/d/csm_Construction_web_707c51d25d.jpg"
+        },
+        {
+          "id": "c03-016",
+          "name": {
+            "ru": "Ремонтные составы"
+          },
+          "image": "https://cdn.dam.fixit-holding.com/assets/api/20fea2c1-3a05-45dc-9797-895f35d7cf1a/webp,w_320/"
+        },
+        {
+          "id": "c03-017",
+          "name": {
+            "ru": "Торкрет-смеси"
+          },
+          "image": "https://www.edkm.ru/image/cache/catalog/152-262-1200x800.jpg"
+        },
+        {
+          "id": "c03-018",
+          "name": {
+            "ru": "Сухие бетонные смеси"
+          },
+          "image": "https://rosstip.ru/images/editorjs/79/79bd1c2c.jpg"
+        }
+      ],
+      "image": "https://th.bing.com/th/id/R.22be51682631ccb882787793841f5a78?rik=xteDX63joL6wBw&riu=http%3a%2f%2fworldtranslation.org%2fuploads%2fImage%2fnews_posts%2fpreimushchestva_ispolzovaniya_16.jpg&ehk=cpK%2bpzYnE2UOtbmpz5NxNBO%2bziTTQqI79r2fzGTjPRw%3d&risl=&pid=ImgRaw&r=0"
+    },
+    {
+      "id": "c04",
+      "name": {
+        "ru": "Железобетонные изделия (ЖБИ)",
+        "kk": "Темірбетон бұйымдары (ТББ)"
+      },
+      "items": [
+        {
+          "id": "c04-001",
+          "name": {
+            "ru": "Фундаментные блоки ФБС"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.d6TYAs795AsWHirHBsnpqAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-002",
+          "name": {
+            "ru": "Фундаментные плиты ФЛ"
+          },
+          "image": "https://th.bing.com/th/id/OIP.9JrxkaQDD6MgBQ1cKWHRNAHaFI?w=256&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c04-003",
+          "name": {
+            "ru": "Плиты перекрытия"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.N55MRcEJx-qBn0shgGBPvgHaFe?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-004",
+          "name": {
+            "ru": "Плиты дорожные"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.a4_J1_4KHO642wAqdjvOcQHaFw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-005",
+          "name": {
+            "ru": "Плиты аэродромные"
+          },
+          "image": "https://rdu7.by/wp-content/uploads/pag-14-plita-aerodromnaya.webp"
+        },
+        {
+          "id": "c04-006",
+          "name": {
+            "ru": "Сваи железобетонные"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.Z-xzArWW7psXoe7A1aIVSgHaFC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-007",
+          "name": {
+            "ru": "Ригели"
+          },
+          "image": "https://kmdrus.ru/uploads/894099-ad96b50c0e8d3fce86a687119043699f.jpeg"
+        },
+        {
+          "id": "c04-008",
+          "name": {
+            "ru": "Колонны"
+          }
+        },
+        {
+          "id": "c04-009",
+          "name": {
+            "ru": "Балки"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.vAqpX8n4TgQx-jjtrOQ6VQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-010",
+          "name": {
+            "ru": "Перемычки"
+          },
+          "image": "https://msm62.ru/wp-content/uploads/2015/05/gbi-peremichka-3.jpg"
+        },
+        {
+          "id": "c04-011",
+          "name": {
+            "ru": "Лестничные марши"
+          },
+          "image": "https://okgbi.ru/images/Articles/lestnichnye-marshi/2lmf.jpg"
+        },
+        {
+          "id": "c04-012",
+          "name": {
+            "ru": "Лестничные площадки"
+          },
+          "image": "https://spb.psk-energo.ru/assets/cache_image/upload/lestnichnyie-marshi/ploshhadki-04-22-50_500x500_d40.webp"
+        },
+        {
+          "id": "c04-013",
+          "name": {
+            "ru": "Кольца колодезные"
+          },
+          "image": "https://activen.com.ua/uploads/betonnie-kolza.jpg"
+        },
+        {
+          "id": "c04-014",
+          "name": {
+            "ru": "Днища колодцев"
+          },
+          "image": "https://ruzhbi.ru/uploads/categories/31/4094116231634f103d26f43d6cede0af_Middle.png"
+        },
+        {
+          "id": "c04-015",
+          "name": {
+            "ru": "Крышки колодцев"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.Xfgb6nFZixspCGXIrSjrUgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-016",
+          "name": {
+            "ru": "Лотки железобетонные"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.pI1vduleGC_LIbj9IJAXiQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-017",
+          "name": {
+            "ru": "Трубы железобетонные"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.ySqF5XPzxBpldV0x4yRoBgHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-018",
+          "name": {
+            "ru": "Опоры ЛЭП"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.WjHSNG2UiHOZnh0dcWgiFAHaFR?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c04-019",
+          "name": {
+            "ru": "Бордюры железобетонные"
+          },
+          "image": "https://th.bing.com/th/id/OIP.GBc-xEPv5-aR--SPO47-ywHaHa?w=176&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c04-020",
+          "name": {
+            "ru": "Элементы ограждений"
+          }
+        },
+        {
+          "id": "c04-021",
+          "name": {
+            "ru": "Элементы инженерных сооружений"
+          }
+        },
+        {
+          "id": "c04-022",
+          "name": {
+            "ru": "Индивидуальные ЖБИ"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.hGN8tgTpq_Td4E28swNqtAHaG0?r=0&w=1024&h=943&rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ],
+      "image": "https://tse1.mm.bing.net/th/id/OIP.d6TYAs795AsWHirHBsnpqAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c05",
+      "name": {
+        "ru": "Металлопрокат",
+        "kk": "Металл прокат"
+      },
+      "items": [
+        {
+          "id": "c05-001",
+          "name": {
+            "ru": "Арматура"
+          },
+          "image": "https://th.bing.com/th/id/R.0e1176d205720bb84a167973b943c37c?rik=bObeKnLxYiXnMQ&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c05-002",
+          "name": {
+            "ru": "Круг"
+          },
+          "image": "https://th.bing.com/th/id/OIP.KYdswK5o-HNJGYJiyTZPkQHaHa?w=195&h=195&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c05-003",
+          "name": {
+            "ru": "Квадрат"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.Ctymk5qJKaIaU_gYwoT-qwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-004",
+          "name": {
+            "ru": "Полоса"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP._OxADxx8qxLLR5urnqomKQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-005",
+          "name": {
+            "ru": "Уголок"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.H9bqHevFOBwciGl6_aXrCAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-006",
+          "name": {
+            "ru": "Швеллер"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.5zBixr67MSvAiyJhGIR3KAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-007",
+          "name": {
+            "ru": "Двутавр"
+          },
+          "image": "https://th.bing.com/th/id/OIP.pI0cn8DSZtjY_QSvEc1OxwHaFc?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-008",
+          "name": {
+            "ru": "Балка"
+          },
+          "image": "https://th.bing.com/th/id/OIP.MPIVYG1k5tVRbB7cyN_I5wHaE8?w=288&h=192&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c05-009",
+          "name": {
+            "ru": "Лист горячекатаный"
+          },
+          "image": "https://pkfsst.ru/img/static/287225/list-stalnoj-goryachekatannyj-1.jpeg"
+        },
+        {
+          "id": "c05-010",
+          "name": {
+            "ru": "Лист холоднокатаный"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.Riw4E7GoOTS-4XY3GzqKFwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-011",
+          "name": {
+            "ru": "Лист оцинкованный"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.LmuX7voiUKqdK8GCvpN7uQHaFK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-012",
+          "name": {
+            "ru": "Лист рифлёный"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.NeaJLLZpCTiiPteqo7zD7gHaE3?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-013",
+          "name": {
+            "ru": "Лист нержавеющий"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.dCPVHjn_D1f4SUWd9Fs-wgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-014",
+          "name": {
+            "ru": "Профнастил"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.pfWIpCh1YxnEbz9-NvQsAwHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-015",
+          "name": {
+            "ru": "Труба профильная"
+          },
+          "image": "https://st9.stpulscen.ru/images/product/527/595/157_big.jpg"
+        },
+        {
+          "id": "c05-016",
+          "name": {
+            "ru": "Труба круглая"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.--zxmEtHYhHGpI1DNMDZfgHaFa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-017",
+          "name": {
+            "ru": "Труба электросварная"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.IAaKhAw56HsjFSlcHYfQLQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-018",
+          "name": {
+            "ru": "Труба бесшовная"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.Jo6qxjgCSRvze7E9ga4srAHaF_?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-019",
+          "name": {
+            "ru": "Труба оцинкованная"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.egEc1GlQdpLWAc0xxaaFfwHaHa?r=0&w=688&h=688&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-020",
+          "name": {
+            "ru": "Труба нержавеющая"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.Fbz1xXGuqt4NSlOgBhUhcgHaFO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-021",
+          "name": {
+            "ru": "Металлическая сетка"
+          },
+          "image": "https://ttz.uz/wp-content/uploads/2021/03/setka-dorozhnaya-100h100.jpg"
+        },
+        {
+          "id": "c05-022",
+          "name": {
+            "ru": "Просечно-вытяжной лист"
+          },
+          "image": "https://th.bing.com/th/id/OIP.S8ZzDqnT3ppeGxGiwFo4DQHaE8?w=252&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c05-023",
+          "name": {
+            "ru": "Штрипс"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.cqlMrLh92H6oilbfwPvY5gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-024",
+          "name": {
+            "ru": "Катушка металлическая"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.nV0hpx0wGgbB5o1eyBepOgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-025",
+          "name": {
+            "ru": "Рельсы"
+          },
+          "image": "https://vmrucdn.servicecdn.ru/2023.07/original/64ae7cf082682c2f55f280bf.jpg"
+        },
+        {
+          "id": "c05-026",
+          "name": {
+            "ru": "Металлические закладные"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.dRikU75iklq_Zqnk_ZlgIQHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-027",
+          "name": {
+            "ru": "Металлические шпильки"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.WOf2lcZW7Q7MaxNSEo1a0QHaGC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c05-028",
+          "name": {
+            "ru": "Металлические конструкции"
+          },
+          "image": "https://api.profitsteel.ru/uploads/public/resize/2048/95/81/5a/95815a5dfb41dc08da82f8a56475fbd6.webp"
+        }
+      ],
+      "image": "https://th.bing.com/th/id/R.0e1176d205720bb84a167973b943c37c?rik=bObeKnLxYiXnMQ&pid=ImgRaw&r=0"
+    },
+    {
+      "id": "c06",
+      "name": {
+        "ru": "Металлоконструкции",
+        "kk": "Металл конструкциялар"
+      },
+      "items": [
+        {
+          "id": "c06-001",
+          "name": {
+            "ru": "Фермы"
+          },
+          "image": "https://th.bing.com/th/id/R.ca55ab560252a70ed79a3f03e0995415?rik=3fd9qzPbjI7oQg&riu=http%3a%2f%2fstroitel-list.ru%2fwp-content%2fuploads%2f2021%2f06%2fferma-eto-v-stroitelstve-3.jpg&ehk=E91vwISkvuAo%2btd%2bNEB3HhC4nnP8JVFKSsKhg2y5gO8%3d&risl=&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c06-002",
+          "name": {
+            "ru": "Колонны металлические"
+          },
+          "image": "https://metalstroy-mk.ru/images/news/1595161913-balka-dvutavr-1000x1000.jpg"
+        },
+        {
+          "id": "c06-003",
+          "name": {
+            "ru": "Балки металлические"
+          },
+          "image": "https://tovar.uz/images/company/3177/tovar/99884/o_1_645e2f7d2ea56.jpg"
+        },
+        {
+          "id": "c06-004",
+          "name": {
+            "ru": "Прогоны"
+          },
+          "image": "https://sarrz.ru/f/catalogue/metallokonstrukcii/progony_zdanij.jpg"
+        },
+        {
+          "id": "c06-005",
+          "name": {
+            "ru": "Каркасы зданий"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.xUagNsk7yCK8tpNiw3TQSwHaE7?r=0&w=2000&h=1333&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c06-006",
+          "name": {
+            "ru": "Ангары"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.i1jLI6XL0y1BI8PKzj6OKQHaFh?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c06-007",
+          "name": {
+            "ru": "Навесы"
+          }
+        },
+        {
+          "id": "c06-008",
+          "name": {
+            "ru": "Лестницы металлические"
+          },
+          "image": "https://th.bing.com/th/id/OIP.EnYpNBi-g7aNQhGfmMieZgHaFj?w=276&h=207&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c06-009",
+          "name": {
+            "ru": "Площадки обслуживания"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.P21i7qvYij9GwO1Mx-7cPwHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c06-010",
+          "name": {
+            "ru": "Ограждения"
+          },
+          "image": "https://best-fence.ru/image/cache/catalog/product/vremennye-stroitelnye-ograzhdenija-iso-1024x1024.jpg"
+        },
+        {
+          "id": "c06-011",
+          "name": {
+            "ru": "Ворота"
+          },
+          "image": "https://th.bing.com/th/id/OIP.kpLAWl_qABL6pD-uGYkPDQHaFY?w=219&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c06-012",
+          "name": {
+            "ru": "Двери металлические"
+          },
+          "image": "https://images.satu.kz/105285824_vhodnaya-metallicheskaya-dver.jpg"
+        },
+        {
+          "id": "c06-013",
+          "name": {
+            "ru": "Контейнерные конструкции"
+          },
+          "image": "https://i.pinimg.com/736x/f3/91/16/f391161432209570d20c539fb8c5b422.jpg"
+        },
+        {
+          "id": "c06-014",
+          "name": {
+            "ru": "Модульные конструкции"
+          },
+          "image": "https://doorhan-stroi.ru/uploads/5cccf7da9a390e732d68f48382803e04/imglibrary/elementy-1-min-240716-141031-m938981-1_crop_700x426.jpg"
+        },
+        {
+          "id": "c06-015",
+          "name": {
+            "ru": "Сэндвич-панельные каркасы"
+          },
+          "image": "https://workerprice.ru/wp-content/uploads/2026/01/sendvich-paneli-vertikalniy-montagh.webp"
+        }
+      ],
+      "image": "https://th.bing.com/th/id/R.ca55ab560252a70ed79a3f03e0995415?rik=3fd9qzPbjI7oQg&riu=http%3a%2f%2fstroitel-list.ru%2fwp-content%2fuploads%2f2021%2f06%2fferma-eto-v-stroitelstve-3.jpg&ehk=E91vwISkvuAo%2btd%2bNEB3HhC4nnP8JVFKSsKhg2y5gO8%3d&risl=&pid=ImgRaw&r=0"
+    },
+    {
+      "id": "c07",
+      "name": {
+        "ru": "Кирпич и стеновые материалы",
+        "kk": "Кірпіш және қабырға материалдары"
+      },
+      "items": [
+        {
+          "id": "c07-001",
+          "name": {
+            "ru": "Кирпич керамический"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.mKITzFQpbO7jy_HYTlvOBwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c07-002",
+          "name": {
+            "ru": "Кирпич силикатный"
+          },
+          "image": "https://bc-groupe.fr/19253-large_default/stt-bloc-beton-cellulaire-ep-100mm-haut-25cm-long-60cm-g2400.jpg"
+        },
+        {
+          "id": "c07-003",
+          "name": {
+            "ru": "Кирпич клинкерный"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.jh6h7MosZlqQOQ-umFc86wHaGg?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c07-004",
+          "name": {
+            "ru": "Кирпич облицовочный"
+          },
+          "image": "https://moskeram.ru/upload/iblock/534/534aa2cba6f9a063824334eacfcf9f7f.jpg"
+        },
+        {
+          "id": "c07-005",
+          "name": {
+            "ru": "Кирпич огнеупорный"
+          },
+          "image": "https://www.materik-m.ru/upload/iblock/a79/a799386591e813e10dedf8ceb8685f41.jpg"
+        },
+        {
+          "id": "c07-006",
+          "name": {
+            "ru": "Кирпич полнотелый"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-a/c1000/6745751722.jpg"
+        },
+        {
+          "id": "c07-007",
+          "name": {
+            "ru": "Кирпич пустотелый"
+          },
+          "image": "https://th.bing.com/th/id/R.054d4e5e4b179afe47f35726f9327c42?rik=zovrFFdiqYJLqA&riu=http%3a%2f%2fgorksm.by%2fd%2fimg_414_1.png&ehk=gCaC7IbNZGKjPIt05OsyfmvMUTUiU6UtDRIsmWFVngw%3d&risl=&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c07-008",
+          "name": {
+            "ru": "Газобетонные блоки"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.C1tstd83JIb15jkpo0gLJgHaFr?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c07-009",
+          "name": {
+            "ru": "Пенобетонные блоки"
+          },
+          "image": "https://zegla.by/assets/images/bloki-gazosilikatnyie-minskie.jpg"
+        },
+        {
+          "id": "c07-010",
+          "name": {
+            "ru": "Керамзитобетонные блоки"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.EgrDPm6L89UsOaNiAd4bIwHaE-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c07-011",
+          "name": {
+            "ru": "Шлакоблоки"
+          },
+          "image": "https://www.budblok.if.ua/assets/images/categories/IMG_2132.png"
+        },
+        {
+          "id": "c07-012",
+          "name": {
+            "ru": "Полистиролбетонные блоки"
+          },
+          "image": "https://www.blokprom.ru/media/image/polistirolbeton_(1).png"
+        },
+        {
+          "id": "c07-013",
+          "name": {
+            "ru": "Арболитовые блоки"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.V7dAu8lumEzgosjbmMqzfgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c07-014",
+          "name": {
+            "ru": "Керамические блоки"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.yq5jswY2mhVjlQwCjU8zbgHaEE?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c07-015",
+          "name": {
+            "ru": "Пазогребневые плиты"
+          },
+          "image": "https://media.adeo.com/media/2768115/media.png?width=650&height=650&format=jpg&quality=80&fit=bounds"
+        },
+        {
+          "id": "c07-016",
+          "name": {
+            "ru": "Стеновые бетонные блоки"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.ymWB6qBmyAVS5RPh_mVbzQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c07-017",
+          "name": {
+            "ru": "Фундаментные блоки"
+          },
+          "image": "https://stroyvlg.ru/wp-content/uploads/2024/03/bloki-fbs.jpg"
+        },
+        {
+          "id": "c07-018",
+          "name": {
+            "ru": "Перегородочные блоки"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.7I3E1jjxhruOoWLHG90MsQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c07-019",
+          "name": {
+            "ru": "Силикатные блоки"
+          },
+          "image": "https://solbet-lubartow.pl/wp-content/uploads/2022/07/blok-1024x1024.jpg"
+        }
+      ],
+      "image": "https://tse4.mm.bing.net/th/id/OIP.mKITzFQpbO7jy_HYTlvOBwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c08",
+      "name": {
+        "ru": "Гипсокартон и гипсовые системы",
+        "kk": "Гипсокартон және гипс жүйелері"
+      },
+      "items": [
+        {
+          "id": "c08-001",
+          "name": {
+            "ru": "Гипсокартон обычный"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.3bel7PatCSF5jZZo58ZSxAHaEp?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c08-002",
+          "name": {
+            "ru": "Гипсокартон влагостойкий"
+          },
+          "image": "https://remontcap.ru/wp-content/uploads/2017/08/vlagostokij-gipsokarton.jpg"
+        },
+        {
+          "id": "c08-003",
+          "name": {
+            "ru": "Гипсокартон огнестойкий"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-b/c1000/6900826115.jpg"
+        },
+        {
+          "id": "c08-004",
+          "name": {
+            "ru": "Гипсокартон усиленный"
+          },
+          "image": "https://www.remont3000.ru/upload/resize_cache/webp/resize_cache/iblock/2ac/80_0_1/o4jqmnowt2x8hewx7tpuroduftfxnocg.webp"
+        },
+        {
+          "id": "c08-005",
+          "name": {
+            "ru": "Гипсоволокнистые листы (ГВЛ)"
+          },
+          "image": "https://www.sinograf.com/upload/art/40_img1_ceramic_boards.jpg"
+        },
+        {
+          "id": "c08-006",
+          "name": {
+            "ru": "Аквапанели"
+          },
+          "image": "https://bud-platforma.com.ua/image/cache/catalog/image/catalog/image/catalog/product-main/knauf-indoor-new-2-iipc-1024x1024.jpg"
+        },
+        {
+          "id": "c08-007",
+          "name": {
+            "ru": "Гипсовые плиты"
+          },
+          "image": "https://isol-profi.ru/image/cache/catalog/data/catalog/pgp/plita_pazogrebnevaja_pustotelaja-1200x800.png"
+        },
+        {
+          "id": "c08-008",
+          "name": {
+            "ru": "Профили CD"
+          },
+          "image": "https://stroymart.bg/thumbs/1/240403161348profil-dlja-gipsokartonu-sd-60-06-profstal-1000x1000.jpg"
+        },
+        {
+          "id": "c08-009",
+          "name": {
+            "ru": "Профили UD"
+          },
+          "image": "https://th.bing.com/th/id/R.511ed05e9e9c0a2b3bddd3a7e29c9a61?rik=VvzDSZY8a94TPA&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c08-010",
+          "name": {
+            "ru": "Профили CW"
+          },
+          "image": "https://norgips.bg/media/cache/03/da/03da2f87882c761fbe9f284f2690143e/profil-cw-100-sistemen-s-debelina-na-lamarinata-06-mm.png"
+        },
+        {
+          "id": "c08-011",
+          "name": {
+            "ru": "Профили UW"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.jtKy4EKYLfXJgNWOlEq3PQHaId?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c08-012",
+          "name": {
+            "ru": "Направляющие профили"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.npw0IUrzmeXYoHFXLqD8uwHaGh?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c08-013",
+          "name": {
+            "ru": "Подвесы"
+          },
+          "image": "https://user51928.clients-cdnnow.ru/upload/iblock/765/Podves_4jpg.jpg"
+        },
+        {
+          "id": "c08-014",
+          "name": {
+            "ru": "Соединители"
+          },
+          "image": "https://th.bing.com/th/id/R.5435899988b14f951239ba595d3dddbf?rik=9VQNPVql%2bGoZkQ&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c08-015",
+          "name": {
+            "ru": "Крепёж для гипсокартона"
+          },
+          "image": "https://th.bing.com/th/id/R.6194a9bfdf295fce6bf181deae64ce73?rik=l0I5XKqCVcZk%2fw&riu=http%3a%2f%2ffccland.ru%2fuploads%2fposts%2f2019-04%2f1554321682_krepezh-dlya-gipsokartona-1.jpg&ehk=1bBetGfrncJkMnVnjn5mCuYYkSFw%2fZxpS%2bHJPHTWRJc%3d&risl=&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c08-016",
+          "name": {
+            "ru": "Ревизионные люки"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.FnT_G4MXFJKMaVOXe4Wk9QHaGq?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c08-017",
+          "name": {
+            "ru": "Углозащитные профили"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.35D4YLY7ZVfCGyMxTP-7sQHaE9?r=0&w=897&h=600&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c08-018",
+          "name": {
+            "ru": "Комплектующие для потолков"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.Dn1jSqY6MKqXSbxoDxXziAHaHa?r=0&w=600&h=600&rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ],
+      "image": "https://tse2.mm.bing.net/th/id/OIP.3bel7PatCSF5jZZo58ZSxAHaEp?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c09",
+      "name": {
+        "ru": "Сухие строительные смеси",
+        "kk": "Құрғақ құрылыс қоспалары"
+      },
+      "items": [
+        {
+          "id": "c09-001",
+          "name": {
+            "ru": "Кладочные смеси"
+          },
+          "image": "https://real.re-mix.ru/upload/resize_cache/iblock/c55/400_1000_1/8ws2qkkpxdru0nacqfwe303lkkaaqg3u.png"
+        },
+        {
+          "id": "c09-002",
+          "name": {
+            "ru": "Штукатурные смеси"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/stroitelnye-materialy/suhie-smesi/6433351/1200x800/70009987.jpg"
+        },
+        {
+          "id": "c09-003",
+          "name": {
+            "ru": "Шпаклёвки"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/f_auto/q_auto/dpr_1.0/c_pad/w_1000/h_1000/v1732541339/lmcode/lXuboG-ZfU6BNymk3Z8Fwg/13562950.png"
+        },
+        {
+          "id": "c09-004",
+          "name": {
+            "ru": "Наливные полы"
+          },
+          "image": "https://bigfoto.name/photo/uploads/posts/2023-03/1679047512_bigfoto-name-p-nalivnoi-pol-ustroistvo-32.jpg"
+        },
+        {
+          "id": "c09-005",
+          "name": {
+            "ru": "Стяжки"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.5EWPx9ykoQHWLI_sCbY9iAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c09-006",
+          "name": {
+            "ru": "Плиточные клеи"
+          },
+          "image": "https://th.bing.com/th/id/OIP.o0KlnHmXyamGAPK3-HsZCgHaFj?w=277&h=208&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c09-007",
+          "name": {
+            "ru": "Клеи для камня"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/v1661869974/lmcode/9mxX-RNE2UGleOpMChDCXg/18829124.jpg"
+        },
+        {
+          "id": "c09-008",
+          "name": {
+            "ru": "Клеи для теплоизоляции"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.c7qHowBgYENXgGKcYEzx4AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c09-009",
+          "name": {
+            "ru": "Затирки для швов"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.gXfFYyMHtSX8BzxXh4OjwwHaJL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c09-010",
+          "name": {
+            "ru": "Гидроизоляционные смеси"
+          },
+          "image": "https://www.gresstime.ru/files/products/HIDROFLEX_5kg_2020.1024x768w.png"
+        },
+        {
+          "id": "c09-011",
+          "name": {
+            "ru": "Ремонтные смеси"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.UjJ6W50cK0XSptWfBk1GaAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c09-012",
+          "name": {
+            "ru": "Монтажные смеси"
+          },
+          "image": "https://images.deal.by/456186292_w200_h200_ilmax-gips-montazh-12kg.jpg"
+        },
+        {
+          "id": "c09-013",
+          "name": {
+            "ru": "Фасадные смеси"
+          },
+          "image": "https://alfastroy.kharkov.ua/images/categories/kupit-shtukaturku-cena-kharkov.png"
+        },
+        {
+          "id": "c09-014",
+          "name": {
+            "ru": "Декоративные штукатурки"
+          },
+          "image": "https://shtukaturka72.ru/files/uploads/Stati/334.jpg"
+        },
+        {
+          "id": "c09-015",
+          "name": {
+            "ru": "Грунтовки"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.1zenHybEW4Bl2tr4wpP9IwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c09-016",
+          "name": {
+            "ru": "Ровнители"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.0Yea9MV0g8rWeNE9fqM2vAHaKR?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c09-017",
+          "name": {
+            "ru": "Смеси для кладки газоблока"
+          },
+          "image": "https://domovou.org.ua/1678-thickbox_default/klej-dlya-gazoblokov-ceresit-st-24-25-kg.jpg"
+        },
+        {
+          "id": "c09-018",
+          "name": {
+            "ru": "Огнезащитные составы"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.1djpsm2ahkyUEIKhSYHojAHaHr?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c09-019",
+          "name": {
+            "ru": "Теплоизоляционные штукатурки"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.hRv5G4m9Vb3lfDMNI_eLGQHaFk?r=0&w=1604&h=1205&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c09-020",
+          "name": {
+            "ru": "Специализированные промышленные смеси"
+          },
+          "image": "https://static.insales-cdn.com/images/collections/1/4321/91156705/a5d20b7e06f8dfb279ef4c6356d9c8cd.jpg"
+        }
+      ],
+      "image": "https://real.re-mix.ru/upload/resize_cache/iblock/c55/400_1000_1/8ws2qkkpxdru0nacqfwe303lkkaaqg3u.png"
+    },
+    {
+      "id": "c10",
+      "name": {
+        "ru": "Теплоизоляционные материалы",
+        "kk": "Жылу оқшаулағыш материалдар"
+      },
+      "items": [
+        {
+          "id": "c10-001",
+          "name": {
+            "ru": "Минеральная вата"
+          },
+          "image": "https://static.insales-cdn.com/files/1/4067/13676515/original/Mineral_naja_vata_kupit_v_Moskve.JPG"
+        },
+        {
+          "id": "c10-002",
+          "name": {
+            "ru": "Базальтовая вата"
+          },
+          "image": "https://media.knauf.com/a/FSxz9w51BiLeCn96VxpCSS"
+        },
+        {
+          "id": "c10-003",
+          "name": {
+            "ru": "Стекловата"
+          },
+          "image": "https://refresh.by/steklovata.jpg"
+        },
+        {
+          "id": "c10-004",
+          "name": {
+            "ru": "Каменная вата"
+          },
+          "image": "https://th.bing.com/th/id/R.9fe1a7bf2b0f7a7ec25c7c50a34fb0e2?rik=MmMkRlZAALDP4A&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c10-005",
+          "name": {
+            "ru": "Пенополистирол (ППС)"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.RGUmztHpz7XK42mDSBB78wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c10-006",
+          "name": {
+            "ru": "Экструдированный пенополистирол (XPS)"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.8_o4dluHTWWYrG8vGXi6LQHaGq?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c10-007",
+          "name": {
+            "ru": "Пенополиуретан"
+          },
+          "image": "https://th.bing.com/th/id/R.989b0a89cb13e7de22c9d0f0e752b6f6?rik=sDA11CRf0eiNCQ&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c10-008",
+          "name": {
+            "ru": "PIR-плиты"
+          },
+          "image": "https://uvalueinsulations.co.uk/wp-content/uploads/2025/03/Untitled-design-59.jpg"
+        },
+        {
+          "id": "c10-009",
+          "name": {
+            "ru": "PUR-плиты"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.i8x9fcRsfodS04cdo-Se9AHaED?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c10-010",
+          "name": {
+            "ru": "Пенополиэтилен"
+          },
+          "image": "https://allfoamtape.com/wp-content/uploads/2024/07/33461721727548_.pic_.webp"
+        },
+        {
+          "id": "c10-011",
+          "name": {
+            "ru": "Вспененное стекло"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.ia-7AovstWovVtyawEnPKAHaGx?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c10-012",
+          "name": {
+            "ru": "Керамзит",
+            "kk": "Керамзит"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.xkLEBnIPkseOaSgHiR-XlwHaFe?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c10-013",
+          "name": {
+            "ru": "Теплоизоляционные маты"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.3mLe5AiEjaOgj2tzS0aeAgHaHY?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c10-014",
+          "name": {
+            "ru": "Теплоизоляционные цилиндры"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.cs78gTwVaE1ps6CBIKejKAHaE_?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c10-015",
+          "name": {
+            "ru": "Теплоизоляционные скорлупы"
+          },
+          "image": "https://th.bing.com/th/id/OIP.cFUUKStpKMn9psQ7nl53lwHaF0?w=248&h=194&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c10-016",
+          "name": {
+            "ru": "Теплоизоляционные плиты"
+          },
+          "image": "https://bigfoto.name/photo/uploads/posts/2023-09/1696092148_bigfoto-name-p-teploizolyatsionnaya-plita-26.jpg"
+        },
+        {
+          "id": "c10-017",
+          "name": {
+            "ru": "Теплоизоляционные рулоны"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.alDp02xScUaXNYcaw-F6CQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ],
+      "image": "https://static.insales-cdn.com/files/1/4067/13676515/original/Mineral_naja_vata_kupit_v_Moskve.JPG"
+    },
+    {
+      "id": "c11",
+      "name": {
+        "ru": "Гидроизоляция",
+        "kk": "Гидрооқшаулау"
+      },
+      "items": [
+        {
+          "id": "c11-001",
+          "name": {
+            "ru": "Рулонная гидроизоляция"
+          },
+          "image": "https://th.bing.com/th/id/R.f40bfe05df72fa0a9b4daa63c9e5021c?rik=s9ADOfgIVFihiA&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c11-002",
+          "name": {
+            "ru": "Битумная гидроизоляция"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.ForlbwjM1JrzRJq42MYCmwHaFw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c11-003",
+          "name": {
+            "ru": "Полимерная мембрана"
+          },
+          "image": "https://s13emagst.akamaized.net/products/83928/83927575/images/res_411e9d8511c8eea2b82e178864d2713d.jpg?width=720&height=720&hash=1D91553FBA1945FA617D2E49F963113E"
+        },
+        {
+          "id": "c11-004",
+          "name": {
+            "ru": "ПВХ-мембрана"
+          },
+          "image": "https://th.bing.com/th/id/OIP.X1kJ6WtWXe2LPTYc0h8HFgHaE7?w=244&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c11-005",
+          "name": {
+            "ru": "ТПО-мембрана"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.eya49R3Te0FDPE52J3fn5gHaFo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c11-006",
+          "name": {
+            "ru": "EPDM-мембрана"
+          },
+          "image": "https://uzvmarket.com.ua/content/images/16/1024x1024l80mc0/membrana-epdm-1-mm-3m-kh-30m-dlia-staviv-i-stvochkiv-56037555226725.png"
+        },
+        {
+          "id": "c11-007",
+          "name": {
+            "ru": "Проникающая гидроизоляция"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-y/c1000/6732069442.jpg"
+        },
+        {
+          "id": "c11-008",
+          "name": {
+            "ru": "Обмазочная гидроизоляция"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.H0HXBxP-Yx8FdKqDQtoC6gHaFw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c11-009",
+          "name": {
+            "ru": "Цементная гидроизоляция"
+          },
+          "image": "https://basika.ru/upload/medialibrary/79f/kvo72le6m2k2atybm5kfrz8wz1lypids.png"
+        },
+        {
+          "id": "c11-010",
+          "name": {
+            "ru": "Жидкая резина"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.g0R5tDZ4-8EPSC41GTtlugHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c11-011",
+          "name": {
+            "ru": "Бентонитовые маты"
+          },
+          "image": "https://static.mercdn.net/item/detail/orig/photos/m26594680775_2.jpg?1767083153"
+        },
+        {
+          "id": "c11-012",
+          "name": {
+            "ru": "Гидроизоляционные мастики"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.elufBY_2614hn_vA-kxvsAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c11-013",
+          "name": {
+            "ru": "Гидрошпонки"
+          },
+          "image": "https://kalmatron.ru/upload/articles_images/16019/gidroshponki.jpg"
+        },
+        {
+          "id": "c11-014",
+          "name": {
+            "ru": "Гидроизоляционные ленты"
+          },
+          "image": "https://kalmatron.ru/upload/articles_images/12848/05-1.jpg"
+        },
+        {
+          "id": "c11-015",
+          "name": {
+            "ru": "Дренажные мембраны"
+          },
+          "image": "https://www.matgeco.be/wp-content/uploads/isoline-20-2.jpg"
+        },
+        {
+          "id": "c11-016",
+          "name": {
+            "ru": "Пароизоляционные материалы"
+          },
+          "image": "https://www.agrotema.ru/upload/Photos/Penopolietilen/penopolietilen-s-folgoj.jpg"
+        },
+        {
+          "id": "c11-017",
+          "name": {
+            "ru": "Герметизирующие составы"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.noAl6QbxUuhhxfSuTpZnAAHaGR?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ],
+      "image": "https://th.bing.com/th/id/R.f40bfe05df72fa0a9b4daa63c9e5021c?rik=s9ADOfgIVFihiA&pid=ImgRaw&r=0"
+    },
+    {
+      "id": "c12",
+      "name": {
+        "ru": "Кровельные материалы",
+        "kk": "Шатыр материалдары"
+      },
+      "items": [
+        {
+          "id": "c12-001",
+          "name": {
+            "ru": "Металлочерепица"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.OGqunoxmoqD1niYiiwqs4gHaDs?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-002",
+          "name": {
+            "ru": "Профнастил кровельный"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.gK7NxV-cJdRxU2Vb-PJYwQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-003",
+          "name": {
+            "ru": "Гибкая черепица"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.uAIbXIwve85U_fm6bSYr0QHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-004",
+          "name": {
+            "ru": "Керамическая черепица"
+          },
+          "image": "https://bouw.ru/userfiles/1930_image001.jpg"
+        },
+        {
+          "id": "c12-005",
+          "name": {
+            "ru": "Цементно-песчаная черепица"
+          },
+          "image": "https://www.klinkerhaus.ru/files/braas/cement-pesch/foto/taunus_krasnyj.jpg"
+        },
+        {
+          "id": "c12-006",
+          "name": {
+            "ru": "Композитная черепица"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.k7JQ4Q-VakQSR9M_CcTzSAHaEO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-007",
+          "name": {
+            "ru": "Фальцевая кровля"
+          },
+          "image": "https://krovelson.ru/upload/images/blog/faltsevaya-krovlya/faltsevaya-krovlya3.png"
+        },
+        {
+          "id": "c12-008",
+          "name": {
+            "ru": "Рулонная кровля"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.sQsV8RSOth3dZOwnKwZuAwHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-009",
+          "name": {
+            "ru": "Наплавляемая кровля"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.pIzvZVkwoeGKlLO0VE-R4QHaDX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-010",
+          "name": {
+            "ru": "Мембранная кровля"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.zps_zhbiM1ejnglxBn7-SgHaFU?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-011",
+          "name": {
+            "ru": "Ондулин"
+          },
+          "image": "https://th.bing.com/th/id/R.a6a5afc0cdbc98e7f5584382e4fca0b5?rik=D43uL2tCRMtgjQ&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c12-012",
+          "name": {
+            "ru": "Шифер"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.mGjvEgC9Cca2OeRG4uh8UQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-013",
+          "name": {
+            "ru": "Поликарбонат"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.zgfuwtRa7f5XhaW1ktcQcQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-014",
+          "name": {
+            "ru": "Кровельные сэндвич-панели"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.hVSEEpF0fIopbSqWHOkx9gHaGS?r=0&w=501&h=425&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-015",
+          "name": {
+            "ru": "Кровельные утеплители"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.vzfxH6WNIYgyt-KmiJqtsgHaHa?r=0&w=480&h=480&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c12-016",
+          "name": {
+            "ru": "Кровельные аксессуары"
+          },
+          "image": "https://thb.tildacdn.com/tild3563-6366-4761-b266-396364376639/-/resize/504x/73b9ed20fbfdaa20d438.png"
+        },
+        {
+          "id": "c12-017",
+          "name": {
+            "ru": "Водосточные системы"
+          },
+          "image": "https://www.tn.ru/upload/resize_cache/iblock/559/mdz6dvt5g4fhor6367t5b0kwzfccj796/1400_1400_1/Prod_PVC_black-_1_.png"
+        },
+        {
+          "id": "c12-018",
+          "name": {
+            "ru": "Снегозадержатели"
+          },
+          "image": "https://dianakazan.ru/img/cat/bezopasnost-krovli/cnegozaderzhateli/snegozaderjateli-6-1.jpg"
+        },
+        {
+          "id": "c12-019",
+          "name": {
+            "ru": "Кровельные проходки"
+          },
+          "image": "https://www.tophouse.ru/images/price/elementyi-ventilyatsii-doma/borge-borge-krovelnyie-prohodki/tgelrat4hpqqy7hpbixrcuooljcdjksjl5bykykc9g3tvwnd9c-zpphnzt6emmcae0ahqmk7qjyvuxek35ho3q-3d-3d-uid-0-filename-8017-201.jpg"
+        },
+        {
+          "id": "c12-020",
+          "name": {
+            "ru": "Кровельные аэраторы"
+          },
+          "image": "https://slp.su/image/cache/catalog/product-pics/vilpe/classic-ktv/vilpe-kv-classic-ktv-07-640x640.jpg"
+        }
+      ],
+      "image": "https://tse2.mm.bing.net/th/id/OIP.OGqunoxmoqD1niYiiwqs4gHaDs?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c13",
+      "name": {
+        "ru": "Фасадные материалы",
+        "kk": "Қасбет материалдары"
+      },
+      "items": [
+        {
+          "id": "c13-001",
+          "name": {
+            "ru": "Фасадная штукатурка"
+          }
+        },
+        {
+          "id": "c13-002",
+          "name": {
+            "ru": "Фасадные краски"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/stroitelnye-materialy/otdelochnye-materialy/7444393/1000x1000/85644655.jpg"
+        },
+        {
+          "id": "c13-003",
+          "name": {
+            "ru": "Фасадные панели"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.c9yfECfVSu0RaYRU7Hk5WQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c13-004",
+          "name": {
+            "ru": "Фасадный керамогранит"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.YOkKwLHEyW9-xT2PbN79FwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c13-005",
+          "name": {
+            "ru": "Фасадный клинкер"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.1lj4jXVSaZT1cV-Kx4NsqQHaFg?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c13-006",
+          "name": {
+            "ru": "Фиброцементные панели"
+          },
+          "image": "https://vicoustic.com/cdn/shop/files/Flat_Panel_VMT_Sample_Pack_13x10_Patterns.webp?v=1772704334&width=3080"
+        },
+        {
+          "id": "c13-007",
+          "name": {
+            "ru": "Композитные панели"
+          },
+          "image": "https://i.pinimg.com/736x/01/33/8d/01338dc5431690239c53e4549982dbfc.jpg"
+        },
+        {
+          "id": "c13-008",
+          "name": {
+            "ru": "HPL-панели"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.0B_1ARk5TrfnejV_QEKbhwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c13-009",
+          "name": {
+            "ru": "Металлические фасады"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.iwYd5msVqsX1fPrM0KZ4RgHaKJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c13-010",
+          "name": {
+            "ru": "Сайдинг"
+          }
+        },
+        {
+          "id": "c13-011",
+          "name": {
+            "ru": "Фасадный камень"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.g6MfRrGHoFvIwhyiERPh0gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c13-012",
+          "name": {
+            "ru": "Декоративный кирпич"
+          },
+          "image": "https://bigfoto.name/uploads/posts/2022-01/1643392809_38-bigfoto-name-p-dekorativnii-kirpich-dlya-naruzhnoi-otdelk-87.jpg"
+        },
+        {
+          "id": "c13-013",
+          "name": {
+            "ru": "Фасадная сетка"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.59j-fHzYWohzAxF_--7-iQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c13-014",
+          "name": {
+            "ru": "Фасадные дюбели"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/krepezh/metizy/7738384/1000x1000/89418526.jpg"
+        },
+        {
+          "id": "c13-015",
+          "name": {
+            "ru": "Подсистемы фасадов"
+          }
+        },
+        {
+          "id": "c13-016",
+          "name": {
+            "ru": "Кронштейны"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.dg06czR-4OkoM5QGezE3iQHaFd?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c13-017",
+          "name": {
+            "ru": "Направляющие"
+          },
+          "image": "https://prjaga.ru/wp-content/uploads/2025/04/4-32.jpg"
+        },
+        {
+          "id": "c13-018",
+          "name": {
+            "ru": "Фасадные утеплители"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-1-a/c1000/6964494346.jpg"
+        },
+        {
+          "id": "c13-019",
+          "name": {
+            "ru": "Фасадные профили"
+          },
+          "image": "https://th.bing.com/th/id/R.b0966ebee904d7185fd40426b7bc7988?rik=ATVGZKSFolUozw&riu=http%3a%2f%2fwww.aluminobond.com%2fwp-content%2fuploads%2f2020%2f06%2finstall-ACP.jpg&ehk=GYo%2bKVyWaJ4uvPaTi8KVsd%2bl0EgpInNShSSoLUkbCBs%3d&risl=&pid=ImgRaw&r=0"
+        }
+      ],
+      "image": "https://cdn.vseinstrumenti.ru/images/goods/stroitelnye-materialy/otdelochnye-materialy/7444393/1000x1000/85644655.jpg"
+    },
+    {
+      "id": "c14",
+      "name": {
+        "ru": "Лакокрасочные материалы",
+        "kk": "Лак-бояу материалдары"
+      },
+      "items": [
+        {
+          "id": "c14-001",
+          "name": {
+            "ru": "Интерьерные краски"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.RFq3gOJFtmOuYs_QGFAstQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c14-002",
+          "name": {
+            "ru": "Фасадные краски"
+          }
+        },
+        {
+          "id": "c14-003",
+          "name": {
+            "ru": "Акриловые краски"
+          }
+        },
+        {
+          "id": "c14-004",
+          "name": {
+            "ru": "Алкидные краски"
+          }
+        },
+        {
+          "id": "c14-005",
+          "name": {
+            "ru": "Эпоксидные краски"
+          }
+        },
+        {
+          "id": "c14-006",
+          "name": {
+            "ru": "Полиуретановые краски"
+          }
+        },
+        {
+          "id": "c14-007",
+          "name": {
+            "ru": "Водоэмульсионные краски"
+          }
+        },
+        {
+          "id": "c14-008",
+          "name": {
+            "ru": "Эмали"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.RFq3gOJFtmOuYs_QGFAstQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c14-009",
+          "name": {
+            "ru": "Грунт-эмали"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-4/c1000/6245392240.jpg"
+        },
+        {
+          "id": "c14-010",
+          "name": {
+            "ru": "Антикоррозионные покрытия"
+          },
+          "image": "https://spektrlkm.ru/upload/resize_cache/webp/iblock/e8a/Antikor_bep.webp"
+        },
+        {
+          "id": "c14-011",
+          "name": {
+            "ru": "Огнезащитные краски"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.oCESiX4HvTvc3WSC02HLTQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c14-012",
+          "name": {
+            "ru": "Лаки"
+          }
+        },
+        {
+          "id": "c14-013",
+          "name": {
+            "ru": "Морилки"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.u5d7q2UPjaUHFAqSD8CaGAHaFz?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c14-014",
+          "name": {
+            "ru": "Пропитки для дерева"
+          }
+        },
+        {
+          "id": "c14-015",
+          "name": {
+            "ru": "Растворители"
+          }
+        },
+        {
+          "id": "c14-016",
+          "name": {
+            "ru": "Разбавители"
+          }
+        },
+        {
+          "id": "c14-017",
+          "name": {
+            "ru": "Грунтовки"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.1zenHybEW4Bl2tr4wpP9IwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c14-018",
+          "name": {
+            "ru": "Антисептики"
+          }
+        },
+        {
+          "id": "c14-019",
+          "name": {
+            "ru": "Декоративные покрытия"
+          }
+        },
+        {
+          "id": "c14-020",
+          "name": {
+            "ru": "Промышленные покрытия"
+          }
+        }
+      ],
+      "image": "https://tse1.mm.bing.net/th/id/OIP.RFq3gOJFtmOuYs_QGFAstQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c15",
+      "name": {
+        "ru": "Плитка и облицовочные материалы",
+        "kk": "Плитка және қаптау материалдары"
+      },
+      "items": [
+        {
+          "id": "c15-001",
+          "name": {
+            "ru": "Керамическая плитка"
+          },
+          "image": "https://rkeramika.ru/image/data/blog/20211012/88.jpg"
+        },
+        {
+          "id": "c15-002",
+          "name": {
+            "ru": "Керамогранит"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.WHjFZ8ZZRUbktQLxL1qZvQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-003",
+          "name": {
+            "ru": "Мозаика"
+          },
+          "image": "https://i.pinimg.com/736x/14/e1/e9/14e1e9c268a090bcc0d0b25a6eb7ebba.jpg"
+        },
+        {
+          "id": "c15-004",
+          "name": {
+            "ru": "Клинкерная плитка"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.PC9x1S5TYw5h_rSRLLospgHaFl?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-005",
+          "name": {
+            "ru": "Фасадная плитка"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.HS3dm2GaRPA6NyBiUG_vVQHaEx?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-006",
+          "name": {
+            "ru": "Напольная плитка"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.xLUYLgwfKzJB6L3uZ_1b1AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-007",
+          "name": {
+            "ru": "Настенная плитка"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.ioQTtDcteiGl4Vns0YWzjAHaE3?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-008",
+          "name": {
+            "ru": "Тротуарная плитка"
+          },
+          "image": "https://plitkafasad.ru/wp-content/uploads/cat-plitka-bruschatka.jpg"
+        },
+        {
+          "id": "c15-009",
+          "name": {
+            "ru": "Натуральный камень"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.NSwywkSvOCDgC73Iu5J7RQHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-010",
+          "name": {
+            "ru": "Искусственный камень"
+          },
+          "image": "https://bigfoto.name/uploads/posts/2021-12/1638703561_20-bigfoto-name-p-iskusstvennii-kamen-dekor-na-stenu-21.jpg"
+        },
+        {
+          "id": "c15-011",
+          "name": {
+            "ru": "Мрамор"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.qq0JFmLxapJzUMjA-hgDVQHaF1?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-012",
+          "name": {
+            "ru": "Гранит"
+          },
+          "image": "https://mramor-granit.com/var/upload/blog/czvet.jpg"
+        },
+        {
+          "id": "c15-013",
+          "name": {
+            "ru": "Травертин"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP._bAtJ2xJG7whcxhEO_PAiwHaHZ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-014",
+          "name": {
+            "ru": "Оникс"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.GnPRNAlOEFWk-NuwCL2Z0AHaF7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-015",
+          "name": {
+            "ru": "Декоративные панели"
+          }
+        },
+        {
+          "id": "c15-016",
+          "name": {
+            "ru": "Облицовочные листы"
+          },
+          "image": "https://media.adeo.com/mkp/d788edf7362429d0276b451f71f2e0b0/media.jpg?width=3000&height=3000&format=jpg&quality=80&fit=bounds"
+        },
+        {
+          "id": "c15-017",
+          "name": {
+            "ru": "Плиточные профили"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.3eD1kGqgEUMe9U9fBcSwFwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c15-018",
+          "name": {
+            "ru": "Плинтусы"
+          },
+          "image": "https://www.materik-m.ru/upload/iblock/cfb/c9njbb1hqzmr711xde26xm4o1e4rp8c2.jpg"
+        },
+        {
+          "id": "c15-019",
+          "name": {
+            "ru": "Декоративные вставки"
+          },
+          "image": "https://media.3dplitka.ru/CACHE/images/images/tiles/images/moneli-decor/latunnye-vstavki/1.92d9d9610193.jpg"
+        }
+      ],
+      "image": "https://rkeramika.ru/image/data/blog/20211012/88.jpg"
+    },
+    {
+      "id": "c16",
+      "name": {
+        "ru": "Напольные покрытия",
+        "kk": "Еден жабындары"
+      },
+      "items": [
+        {
+          "id": "c16-001",
+          "name": {
+            "ru": "Ламинат"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.R0nCA9CJ_YGyw8Wj7btEzAHaHa?r=0&pid=ImgDet&w=474&h=474&rs=1&o=7&rm=3"
+        },
+        {
+          "id": "c16-002",
+          "name": {
+            "ru": "Паркет"
+          },
+          "image": "https://th.bing.com/th/id/OIP.-KGlnz5ox6JhasgKfaT9gQHaFQ?w=236&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c16-003",
+          "name": {
+            "ru": "Паркетная доска"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.DAE0WjCo3lGlsOnPoc_UGAHaHa?r=0&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c16-004",
+          "name": {
+            "ru": "Инженерная доска"
+          },
+          "image": "https://i.pinimg.com/736x/d6/15/e0/d615e0fcfbc67f928c458e433c0cb4ba.jpg"
+        },
+        {
+          "id": "c16-005",
+          "name": {
+            "ru": "Массивная доска"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.t5Bv4K9q5xP_X7Us4cmqpAHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c16-006",
+          "name": {
+            "ru": "Виниловые покрытия"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.IiokpwM6sxFdymom29XleQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c16-007",
+          "name": {
+            "ru": "SPC-плитка"
+          },
+          "image": "https://skill-spb.ru/shop/product/spc_v14_73_mini.jpg"
+        },
+        {
+          "id": "c16-008",
+          "name": {
+            "ru": "LVT-плитка"
+          }
+        },
+        {
+          "id": "c16-009",
+          "name": {
+            "ru": "Линолеум"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.RJ1NRdsVeBj6PUX_WzUpawHaDt?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c16-010",
+          "name": {
+            "ru": "Ковролин"
+          },
+          "image": "https://th.bing.com/th/id/OIP.o1wHLvS_sREaYjDarC99RgHaFD?w=260&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c16-011",
+          "name": {
+            "ru": "Резиновые покрытия"
+          },
+          "image": "https://unionpolymers.ru/wp-content/uploads/2024/03/vidy-rezinovogo-pokrytiya.jpg"
+        },
+        {
+          "id": "c16-012",
+          "name": {
+            "ru": "Промышленные полы"
+          },
+          "image": "https://th.bing.com/th/id/R.4d8c23816e030bad04dd3e1b8f84ec6f?rik=xn3DFK8aywuRxA&riu=http%3a%2f%2fmasternpol.ru%2fwp-content%2fuploads%2f2017%2f05%2fbetonnie-poly.jpg&ehk=Zvxy0qDDcCYqjK3CRo3oO1RcNUZ15dBaPnePE8kr9Fc%3d&risl=&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c16-013",
+          "name": {
+            "ru": "Эпоксидные полы"
+          },
+          "image": "https://static.tildacdn.com/tild3434-6134-4163-b237-613432303935/WhatsApp_Image_2024-.jpeg"
+        },
+        {
+          "id": "c16-014",
+          "name": {
+            "ru": "Полиуретановые полы"
+          },
+          "image": "https://bigfoto.name/uploads/posts/2021-12/1639769936_24-bigfoto-name-p-poliuretanovie-poli-v-kvartire-74.jpg"
+        },
+        {
+          "id": "c16-015",
+          "name": {
+            "ru": "Спортивные покрытия"
+          },
+          "image": "https://dvorik.kz/public/uploads/store/product/bbdd8a6b7644c783e6800b2d5b0b6d67.jpg"
+        },
+        {
+          "id": "c16-016",
+          "name": {
+            "ru": "Фальшполы"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.5OEErd0ZQZqe9972d7PAvQHaD-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c16-017",
+          "name": {
+            "ru": "Плинтусы"
+          },
+          "image": "https://www.materik-m.ru/upload/iblock/cfb/c9njbb1hqzmr711xde26xm4o1e4rp8c2.jpg"
+        },
+        {
+          "id": "c16-018",
+          "name": {
+            "ru": "Подложки"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.xWNqa70Wq6GDZlopLdlUNAHaE8?r=0&pid=ImgDet&w=474&h=316&rs=1&o=7&rm=3"
+        },
+        {
+          "id": "c16-019",
+          "name": {
+            "ru": "Пороги и профили"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.5f4-B2jO-sVnISGZUT236gAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ],
+      "image": "https://tse4.mm.bing.net/th/id/OIP.R0nCA9CJ_YGyw8Wj7btEzAHaHa?r=0&pid=ImgDet&w=474&h=474&rs=1&o=7&rm=3"
+    },
+    {
+      "id": "c17",
+      "name": {
+        "ru": "Древесина и пиломатериалы",
+        "kk": "Ағаш және ағаш материалдары"
+      },
+      "items": [
+        {
+          "id": "c17-001",
+          "name": {
+            "ru": "Доска обрезная"
+          },
+          "image": "https://th.bing.com/th/id/OIP.1Nnb49alQmn3qYhkSemD8AHaHa?w=190&h=190&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c17-002",
+          "name": {
+            "ru": "Доска необрезная"
+          },
+          "image": "https://sever-les.com/wp-content/uploads/2022/12/1531462517_doska-neobr-1.jpg"
+        },
+        {
+          "id": "c17-003",
+          "name": {
+            "ru": "Брус"
+          },
+          "image": "https://maycowood.ru/img/23967162.jpg"
+        },
+        {
+          "id": "c17-004",
+          "name": {
+            "ru": "Брус клеёный"
+          },
+          "image": "https://pil-mos.ru/wp-content/uploads/2022/04/260ea1ad97d111e393cf582c80139263_343eef481fcb11e98e12bc5ff471153b-1.jpg"
+        },
+        {
+          "id": "c17-005",
+          "name": {
+            "ru": "Брус профилированный"
+          },
+          "image": "https://normabrus.ru/upload/iblock/bed/s9owsg683awnhx2qwb5nb71msgutru3z.webp"
+        },
+        {
+          "id": "c17-006",
+          "name": {
+            "ru": "Брус строганный"
+          },
+          "image": "https://rus-lesdom.ru/wp-content/uploads/2018/06/brus-strogannyj-150x150_cr.jpg"
+        },
+        {
+          "id": "c17-007",
+          "name": {
+            "ru": "Рейка"
+          },
+          "image": "https://cdn1.ozone.ru/s3/multimedia-w/c600/6479556788.jpg"
+        },
+        {
+          "id": "c17-008",
+          "name": {
+            "ru": "Вагонка"
+          },
+          "image": "https://th.bing.com/th/id/R.c2602de68804750bce4e708e39720e18?rik=jXV0NOP9YPBXQQ&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c17-009",
+          "name": {
+            "ru": "Имитация бруса"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.wJBrUIgUfXGGqAlDazt_7gHaF7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c17-010",
+          "name": {
+            "ru": "Блок-хаус"
+          },
+          "image": "https://bydom.ru/assets/images/block_house/block_house_2.jpg"
+        },
+        {
+          "id": "c17-011",
+          "name": {
+            "ru": "Фанера"
+          },
+          "image": "https://cdn1.ozone.ru/s3/multimedia-1-g/c600/6927984016.jpg"
+        },
+        {
+          "id": "c17-012",
+          "name": {
+            "ru": "OSB"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.PBpk3meluRjyM2dTcfGSIQHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c17-013",
+          "name": {
+            "ru": "ДСП"
+          },
+          "image": "https://ufastroysnab.ru/images/347.jpg"
+        },
+        {
+          "id": "c17-014",
+          "name": {
+            "ru": "ЛДСП"
+          },
+          "image": "https://th.bing.com/th/id/OIP.lLE9tKQhIW_HcqV3Cu-DbAHaEo?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c17-015",
+          "name": {
+            "ru": "МДФ"
+          },
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.enMM7bfgwmIpYDQL-8-aGwHaEB?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c17-016",
+          "name": {
+            "ru": "ХДФ"
+          },
+          "image": "https://th.bing.com/th/id/OIP.nS5jaufa4i0jO1mgx7cWuwHaFj?w=263&h=194&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c17-017",
+          "name": {
+            "ru": "ЦСП"
+          },
+          "image": "https://th.bing.com/th/id/OIP.YilCcDtJxn72f_4RD1FkZgHaHa?w=160&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c17-018",
+          "name": {
+            "ru": "ДВП"
+          },
+          "image": "https://stroychik.ru/wp-content/uploads/2018/05/dvp-4.jpg"
+        },
+        {
+          "id": "c17-019",
+          "name": {
+            "ru": "LVL-брус"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.YRzk34ZXUiQU6oz5dUEcdQHaD5?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c17-020",
+          "name": {
+            "ru": "CLT-панели"
+          },
+          "image": "https://pogonagh.ru/wp-content/uploads/2018/01/CLT-paneli-proizvodstvo.jpg"
+        },
+        {
+          "id": "c17-021",
+          "name": {
+            "ru": "Деревянные балки"
+          },
+          "image": "https://www.yasue.jp/wp-content/uploads/885a8826f1cd6a42dcfb012d35658a64.jpg"
+        },
+        {
+          "id": "c17-022",
+          "name": {
+            "ru": "Деревянные поддоны"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.kSLV6UyRkdJuCwNmaC7bwQHaFG?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c17-023",
+          "name": {
+            "ru": "Террасная доска"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.Y7zto4N-CX0wftx4UpEbKgHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c17-024",
+          "name": {
+            "ru": "Деревянные щиты"
+          },
+          "image": "https://th.bing.com/th/id/R.6c5ff6b3e3550047894aa353988b7477?rik=yGElR6KemvtqCw&pid=ImgRaw&r=0"
+        }
+      ],
+      "image": "https://th.bing.com/th/id/OIP.1Nnb49alQmn3qYhkSemD8AHaHa?w=190&h=190&c=7&r=0&o=7&pid=1.7&rm=3"
+    },
+    {
+      "id": "c18",
+      "name": {
+        "ru": "Стекло и светопрозрачные конструкции",
+        "kk": "Әйнек және жарық өткізетін конструкциялар"
+      },
+      "items": [
+        {
+          "id": "c18-001",
+          "name": {
+            "ru": "Листовое стекло"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.30Sx7gN7mDSk8cu56oW2OwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c18-002",
+          "name": {
+            "ru": "Закалённое стекло"
+          },
+          "image": "https://image.made-in-china.com/2f0j00afGbHvYrvduB/Bronze-Glass-for-Balcony-and-Canopy.jpg"
+        },
+        {
+          "id": "c18-003",
+          "name": {
+            "ru": "Триплекс"
+          },
+          "image": "https://image.made-in-china.com/155f0j00znjtBMPgnCpv/Tempered-Toughened-Low-E-Bulletproof-Laminated-Safety-Building-Glass.webp"
+        },
+        {
+          "id": "c18-004",
+          "name": {
+            "ru": "Многослойное стекло"
+          },
+          "image": "https://image.made-in-china.com/2f0j00TtMqlcSCZsgo/6-38mm-to-40-28mm-Laminated-Glass-Clear-Coloured-Laminated-Glass-PVB-Interlayer.jpg"
+        },
+        {
+          "id": "c18-005",
+          "name": {
+            "ru": "Энергосберегающее стекло"
+          },
+          "image": "https://niks-m.com/energosberegayushie-steklopakety.jpg"
+        },
+        {
+          "id": "c18-006",
+          "name": {
+            "ru": "Тонированное стекло"
+          },
+          "image": "https://glasssy.ru/wp-content/uploads/foto-kategorii-steklo-tonirovannoe.jpg"
+        },
+        {
+          "id": "c18-007",
+          "name": {
+            "ru": "Армированное стекло"
+          },
+          "image": "https://image.made-in-china.com/2f0j00NUDbrHLcbPoZ/Security-Mesh-Tempered-Specifications-Chicken-Wire-Reinforced-Glass.jpg"
+        },
+        {
+          "id": "c18-008",
+          "name": {
+            "ru": "Стеклопакеты"
+          },
+          "image": "https://image.made-in-china.com/2f0j00ksTWCGrKatpv/Double-Layers-Tempered-Window-Building-Curtain-Wall-Construction-Insulated-Glass.jpg"
+        },
+        {
+          "id": "c18-009",
+          "name": {
+            "ru": "Зеркала"
+          }
+        },
+        {
+          "id": "c18-010",
+          "name": {
+            "ru": "Стеклоблоки"
+          },
+          "image": "https://media.istockphoto.com/id/522280939/photo/glass-block-wall-background.jpg?s=170667a&w=0&k=20&c=Rp3Kfd_hiDwtWCSiDS2Y0a2PCWIstQS_r-hY0w-PtVQ="
+        },
+        {
+          "id": "c18-011",
+          "name": {
+            "ru": "Поликарбонат"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.Ff7rHi1YcqrVdP1wzwryOwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c18-012",
+          "name": {
+            "ru": "Оргстекло"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.0FbSNjqbQwbdATWWBwz6aQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c18-013",
+          "name": {
+            "ru": "Алюминиевые оконные системы"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.HG25hbvdI4qo9ggDnIezCgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c18-014",
+          "name": {
+            "ru": "ПВХ-оконные системы"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.7twE8h6hK-yP2tYPu5pIhgHaFB?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c18-015",
+          "name": {
+            "ru": "Фурнитура для окон"
+          },
+          "image": "https://okucia24.com/img/products/84/95/1.jpg?v=1727692621"
+        },
+        {
+          "id": "c18-016",
+          "name": {
+            "ru": "Уплотнители"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.bh8XOwBVYknyf19XMQbVfQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ],
+      "image": "https://tse2.mm.bing.net/th/id/OIP.30Sx7gN7mDSk8cu56oW2OwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c19",
+      "name": {
+        "ru": "Двери и ворота",
+        "kk": "Есіктер мен қақпалар"
+      },
+      "items": [
+        {
+          "id": "c19-001",
+          "name": {
+            "ru": "Межкомнатные двери"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.24icebap4vR34gRNif317gAAAA?r=0&w=450&h=450&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-002",
+          "name": {
+            "ru": "Входные двери"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.-SMzfMqOnoKd0c00AuGCewHaHE?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-003",
+          "name": {
+            "ru": "Противопожарные двери"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.FO2ZpWUpdZj8SHIZMAvP5QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-004",
+          "name": {
+            "ru": "Технические двери"
+          },
+          "image": "https://content1.rozetka.com.ua/goods/images/big_tile/437209308.png"
+        },
+        {
+          "id": "c19-005",
+          "name": {
+            "ru": "Металлические двери"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.5ODuxe754EaHVKgTxaZanwHaGq?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-006",
+          "name": {
+            "ru": "Алюминиевые двери"
+          },
+          "image": "https://th.bing.com/th/id/R.de31b08326860d32a138ac90b53a4995?rik=7D%2f4ERpYfc3D4Q&riu=http%3a%2f%2fhaustur.by%2fupload%2fiblock%2fac0%2fofnociovqq472ivdbjvf1mkc01btqs2v.jpg&ehk=0QcyJllhPqi7NmasXYEi8B61obY5H3k7UsNJcnJyZRQ%3d&risl=&pid=ImgRaw&r=0"
+        },
+        {
+          "id": "c19-007",
+          "name": {
+            "ru": "Стеклянные двери"
+          },
+          "image": "https://static.insales-cdn.com/images/products/1/3843/178949891/lait-bescvetnoe-dvertsov-min.jpg"
+        },
+        {
+          "id": "c19-008",
+          "name": {
+            "ru": "Промышленные ворота"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.bTHEvvCnsajs2j3Ugd61TwHaHF?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-009",
+          "name": {
+            "ru": "Секционные ворота"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.ZAvcnFEj4nrCzKItK5RttQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-010",
+          "name": {
+            "ru": "Рулонные ворота"
+          },
+          "image": "https://admincontent.bimobject.com/public/productimages/1530b9b6-2df2-4644-ae5a-558280f6e491/8e917d3b-adbc-4a97-9766-dd0dfc2920a6/264997?width=675&height=675&compress=true"
+        },
+        {
+          "id": "c19-011",
+          "name": {
+            "ru": "Откатные ворота"
+          },
+          "image": "https://vorota-zabori.com/images/kartocki/profnastil-s-kovkoj/11.jpg"
+        },
+        {
+          "id": "c19-012",
+          "name": {
+            "ru": "Распашные ворота"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.PSRgn6AXBL4G8sLxDQhrtQHaFE?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-013",
+          "name": {
+            "ru": "Автоматические двери"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.nqdTXNMMzYEjoQqta0G_7wHaFi?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-014",
+          "name": {
+            "ru": "Дверная фурнитура"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.S9TLhtM4Lc3CxFXfLm7H_wHaFd?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-015",
+          "name": {
+            "ru": "Замки"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.cLjYRf8lOF_3tYlqqT42_wHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c19-016",
+          "name": {
+            "ru": "Доводчики"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/krepezh/metizy/1126228/1200x800/51256878.jpg"
+        },
+        {
+          "id": "c19-017",
+          "name": {
+            "ru": "Ручки"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-p/c1000/6313426357.jpg"
+        },
+        {
+          "id": "c19-018",
+          "name": {
+            "ru": "Петли"
+          },
+          "image": "https://zamkitut.ru/upload/iblock/9f5/9f5c4d0a4e8d9f17c6766b6742b4f55b.png"
+        }
+      ],
+      "image": "https://tse2.mm.bing.net/th/id/OIP.24icebap4vR34gRNif317gAAAA?r=0&w=450&h=450&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c20",
+      "name": {
+        "ru": "Крепёж и метизы",
+        "kk": "Бекіткіштер және метиздер"
+      },
+      "items": [
+        {
+          "id": "c20-001",
+          "name": {
+            "ru": "Саморезы"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.UeNjSb2P9_KNv3Pskn79zgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-002",
+          "name": {
+            "ru": "Шурупы"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.LF22LgLHB1i501My8f55LgHaFn?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-003",
+          "name": {
+            "ru": "Болты"
+          },
+          "image": "https://aero-bolt.com/images/cart/6851/bolty.jpg"
+        },
+        {
+          "id": "c20-004",
+          "name": {
+            "ru": "Гайки"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-d/c1000/6327542773.jpg"
+        },
+        {
+          "id": "c20-005",
+          "name": {
+            "ru": "Шайбы"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.rNRO_R69u8mzGH1c4mu0QQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-006",
+          "name": {
+            "ru": "Шпильки"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.4mAuJ_Vyk1KyopA05zkbLAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-007",
+          "name": {
+            "ru": "Анкеры"
+          },
+          "image": "https://tse4.mm.bing.net/th/id/OIP.hCUBsFrYNCdqvlOKJpiWbQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-008",
+          "name": {
+            "ru": "Дюбели"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.OMU0MoZHw-gvOLyzpuUDMwHaGx?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-009",
+          "name": {
+            "ru": "Гвозди"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/krepezh/metizy/4106808/1200x800/66143575.jpg"
+        },
+        {
+          "id": "c20-010",
+          "name": {
+            "ru": "Заклёпки"
+          },
+          "image": "https://image.made-in-china.com/2f0j00UCnRfVosCacF/Stainless-Steel-304-Mushroom-Head-Solid-Rivets.jpg"
+        },
+        {
+          "id": "c20-011",
+          "name": {
+            "ru": "Такелаж"
+          },
+          "image": "https://th.bing.com/th/id/OIP.01gV5LUQupfiH5jrgakKxgHaHS?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-012",
+          "name": {
+            "ru": "Скобы"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/krepezh/metizy/8259639/1000x1000/94725231.jpg"
+        },
+        {
+          "id": "c20-013",
+          "name": {
+            "ru": "Хомуты"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.WqToNhiq2pu6bEUdkUYmawHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-014",
+          "name": {
+            "ru": "Перфорированные пластины"
+          },
+          "image": "https://tse3.mm.bing.net/th/id/OIP.YEQ5Qn132CzffWjQ5W5PVQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c20-015",
+          "name": {
+            "ru": "Уголки крепёжные"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/krepezh/metizy/1227807/560x504/51779311.jpg"
+        },
+        {
+          "id": "c20-016",
+          "name": {
+            "ru": "Монтажные пластины"
+          },
+          "image": "https://static.tildacdn.pro/tild6464-6465-4938-a339-343536633738/ankernaya_plastina.png"
+        },
+        {
+          "id": "c20-017",
+          "name": {
+            "ru": "Резьбовые соединения"
+          },
+          "image": "https://eurasiakrep.ru/assets/images/articles/slide2.jpg"
+        },
+        {
+          "id": "c20-018",
+          "name": {
+            "ru": "Крепёж для фасадов"
+          },
+          "image": "https://eurasiakrep.ru/assets/images/articles/slide2.jpg"
+        },
+        {
+          "id": "c20-019",
+          "name": {
+            "ru": "Крепёж для кровли"
+          },
+          "image": "https://eurasiakrep.ru/assets/images/articles/slide2.jpg"
+        },
+        {
+          "id": "c20-020",
+          "name": {
+            "ru": "Специализированный промышленный крепёж"
+          },
+          "image": "https://eurasiakrep.ru/assets/images/articles/slide2.jpg"
+        }
+      ],
+      "image": "https://tse1.mm.bing.net/th/id/OIP.UeNjSb2P9_KNv3Pskn79zgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "c21",
+      "name": {
+        "ru": "Сварочные материалы",
+        "kk": "Дәнекерлеу материалдары"
+      },
+      "items": [
+        {
+          "id": "c21-001",
+          "name": {
+            "ru": "Электроды"
+          },
+          "image": "https://zvarka.info/wp-content/uploads/2022/01/jelektrody-je-46_1.jpg"
+        },
+        {
+          "id": "c21-002",
+          "name": {
+            "ru": "Сварочная проволока"
+          },
+          "image": "https://th.bing.com/th/id/OIP.dK90AWqkuXZ7pMxlHMh9DwHaE8?w=286&h=191&c=7&r=0&o=7&pid=1.7&rm=3"
+        },
+        {
+          "id": "c21-003",
+          "name": {
+            "ru": "Присадочные прутки"
+          },
+          "image": "https://cas-welding.com/spree/products/1484/medium/CuSi3_2.jpg?1606139584"
+        },
+        {
+          "id": "c21-004",
+          "name": {
+            "ru": "Флюсы"
+          }
+        },
+        {
+          "id": "c21-005",
+          "name": {
+            "ru": "Защитные газы"
+          },
+          "image": "https://all-ready.ru/wp-content/uploads/2026/02/rol-vspomogatelnogo-gaza.webp"
+        },
+        {
+          "id": "c21-006",
+          "name": {
+            "ru": "Сварочные смеси"
+          },
+          "image": "https://images.deal.by/202912104_w640_h640_-novye-gazovye.jpg"
+        },
+        {
+          "id": "c21-007",
+          "name": {
+            "ru": "Абразивные круги"
+          },
+          "image": "https://tse1.mm.bing.net/th/id/OIP.pJYYDAuwUsS7a0PCE1nVtQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "id": "c21-008",
+          "name": {
+            "ru": "Сварочные расходные материалы"
+          },
+          "image": "https://tse2.mm.bing.net/th/id/OIP.FNhE4EjgtcD3jDsHsV5nvAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ],
+      "image": "https://zvarka.info/wp-content/uploads/2022/01/jelektrody-je-46_1.jpg"
+    },
+    {
+      "id": "c22",
+      "name": {
+        "ru": "Строительная химия",
+        "kk": "Құрылыс химиясы"
+      },
+      "items": [
+        {
+          "id": "c22-001",
+          "name": {
+            "ru": "Монтажная пена"
+          },
+          "image": "https://forprof.ru/upload/iblock/8a9/1fvm2h3mv5gbhgadx40umq285elkwajt.png"
+        },
+        {
+          "id": "c22-002",
+          "name": {
+            "ru": "Герметики"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSos2yzD05m5a_6tlAPAyC2-BEGZ5_YmJ8cTiHOZE052Q&s=10"
+        },
+        {
+          "id": "c22-003",
+          "name": {
+            "ru": "Силиконы"
+          },
+          "image": "https://images.satu.kz/219225031_w1280_h640_219225031.jpg"
+        },
+        {
+          "id": "c22-004",
+          "name": {
+            "ru": "Акриловые герметики"
+          },
+          "image": "https://neostrim.kz/upload/iblock/21f/dn8agpn4p8py4f5fbn7h9cgp9lviqnor.jpg"
+        },
+        {
+          "id": "c22-005",
+          "name": {
+            "ru": "Полиуретановые герметики"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/v1746593118/lmcode/B85Kw0nso0-zKy0LF2V_Ng/92369026.jpg"
+        },
+        {
+          "id": "c22-006",
+          "name": {
+            "ru": "Клеевые составы"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcgjCZGHMYsj0ZlSuAluXMu3xX_DXeB9LbfjnniQopQUSx-2SQv41sPGOp&s=10"
+        },
+        {
+          "id": "c22-007",
+          "name": {
+            "ru": "Эпоксидные смолы"
+          },
+          "image": "https://st33.stpulscen.ru/images/product/591/515/017_original.jpg"
+        },
+        {
+          "id": "c22-008",
+          "name": {
+            "ru": "Полиуретановые составы"
+          },
+          "image": "https://promateh.ru/media/images/b499cb11c1471d988.png"
+        },
+        {
+          "id": "c22-009",
+          "name": {
+            "ru": "Добавки в бетон"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/c_pad/q_auto/f_auto/w_1000/h_1000/v1702556984/lmcode/YbPf2nQR20iFU-AarmqbUQ/89342015.png"
+        },
+        {
+          "id": "c22-010",
+          "name": {
+            "ru": "Пластификаторы"
+          },
+          "image": "https://resources.cdn-kaspi.kz/img/m/p/h70/h69/65526788161566.jpg?format=gallery-large"
+        },
+        {
+          "id": "c22-011",
+          "name": {
+            "ru": "Ускорители твердения"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl28KET88un1ZXCMsvj3v8oU8TZRKFukHAU87bmyrGiA&s=10"
+        },
+        {
+          "id": "c22-012",
+          "name": {
+            "ru": "Замедлители твердения"
+          }
+        },
+        {
+          "id": "c22-013",
+          "name": {
+            "ru": "Противоморозные добавки"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQBmKC0dZ0miyNYqiBgFREPkfKmlh_gAotE4jzXaiJ32G8NaCGro64Uq4&s=10"
+        },
+        {
+          "id": "c22-014",
+          "name": {
+            "ru": "Гидрофобизаторы"
+          },
+          "image": "https://arsenal16.kz/image/cache/catalog/import_files/60/60f49ea1-4c85-11ea-80fc-0cc47a7ec1ad_77047960-09b4-11ee-80e1-d8bbc11847c9-1000x1000.jpeg"
+        },
+        {
+          "id": "c22-015",
+          "name": {
+            "ru": "Антисептики"
+          }
+        },
+        {
+          "id": "c22-016",
+          "name": {
+            "ru": "Антикоррозионные составы"
+          },
+          "image": "https://masterwax.ru/upload/iblock/f2a/og0lb7z3awltlri3j7ahiuhkx0p1ttk7/Movil-s-preobr-gruppa.png"
+        },
+        {
+          "id": "c22-017",
+          "name": {
+            "ru": "Очистители"
+          },
+          "image": "https://kudo-purfoam.ru/media/uploads/SMC-10__.jpg"
+        },
+        {
+          "id": "c22-018",
+          "name": {
+            "ru": "Обезжириватели"
+          },
+          "image": "https://images.satu.kz/228068589_w1280_h640_228068589.jpg"
+        },
+        {
+          "id": "c22-019",
+          "name": {
+            "ru": "Химические анкеры"
+          },
+          "image": "https://tytan-professional.ru/wp-content/uploads/6755031b-d5ba-4e69-a653-e1235069ee0d.png"
+        },
+        {
+          "id": "c22-020",
+          "name": {
+            "ru": "Инъекционные составы"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB8P5q2CXlF7DXHkeypgZvu3dv3_tCQyn1GvAuvlMJmg&s=10"
+        },
+        {
+          "id": "c22-021",
+          "name": {
+            "ru": "Демонтажные составы"
+          }
+        },
+        {
+          "id": "c22-022",
+          "name": {
+            "ru": "Огнезащитные составы"
+          },
+          "image": "https://tehstrong.ru/upload/iblock/33e/bf7vq0pz1707l3dwo35cz9lckbvxetxg/Palleta_veder_prozrachnyy_fon_1variant_site.png"
+        }
+      ],
+      "image": "https://forprof.ru/upload/iblock/8a9/1fvm2h3mv5gbhgadx40umq285elkwajt.png"
+    },
+    {
+      "id": "c23",
+      "name": {
+        "ru": "Арматурные и композитные материалы",
+        "kk": "Арматуралық және композиттік материалдар"
+      },
+      "items": [
+        {
+          "id": "c23-001",
+          "name": {
+            "ru": "Стальная арматура"
+          },
+          "image": "https://kzmc.kz/media/uploads/images/Stalnaya_sterjnevaya_armaturaA500_kategoriya.jpg"
+        },
+        {
+          "id": "c23-002",
+          "name": {
+            "ru": "Композитная арматура"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgQuEk2sLEVzfslPY8zSHiJKM8F-7aCjr6p4kqg4tectG37ZxLhMscW34&s=10"
+        },
+        {
+          "id": "c23-003",
+          "name": {
+            "ru": "Стеклопластиковая арматура"
+          },
+          "image": "https://kzmc.kz/media/uploads/images/polimernaya_kompozitnaya_ugleplastikovaya_armatura_kategoriya_2A7TRlL.jpg"
+        },
+        {
+          "id": "c23-004",
+          "name": {
+            "ru": "Базальтопластиковая арматура"
+          },
+          "image": "https://images.satu.kz/207949506_w1280_h640_207949506.jpg"
+        },
+        {
+          "id": "c23-005",
+          "name": {
+            "ru": "Арматурная сетка"
+          },
+          "image": "https://metallosetka.kz/wp-content/uploads/setka-armiruyushchaya4-500x500.jpg"
+        },
+        {
+          "id": "c23-006",
+          "name": {
+            "ru": "Дорожная сетка"
+          },
+          "image": "https://st2.stpulscen.ru/images/product/418/903/745_original.jpg"
+        },
+        {
+          "id": "c23-007",
+          "name": {
+            "ru": "Кладочная сетка"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/v1556289461/lmcode/sK9vQB1X3UiVvPT9TgZVHw/18463898.png"
+        },
+        {
+          "id": "c23-008",
+          "name": {
+            "ru": "Сварная сетка"
+          },
+          "image": "https://profi-dom.kz/wp-content/uploads/2026/08/074fdf3997ba533e073d7e2274a76ce6.webp"
+        },
+        {
+          "id": "c23-009",
+          "name": {
+            "ru": "Вязальная проволока"
+          },
+          "image": "https://metalo-baza.ru/uploads/catalog/vyazalnaya-provoloka.jpg"
+        },
+        {
+          "id": "c23-010",
+          "name": {
+            "ru": "Фибра стальная"
+          },
+          "image": "https://www.geoplenka.ru/upload/shop_1/2/2/1/item_221/item_212.jpg"
+        },
+        {
+          "id": "c23-011",
+          "name": {
+            "ru": "Фибра полипропиленовая"
+          },
+          "image": "https://master-pol.by/upload/iblock/c39/c39217e4d1526efac5691990bdbf9680.jpg"
+        },
+        {
+          "id": "c23-012",
+          "name": {
+            "ru": "Фибра базальтовая"
+          },
+          "image": "https://st44.stpulscen.ru/images/product/488/895/741_original.jpg"
+        },
+        {
+          "id": "c23-013",
+          "name": {
+            "ru": "Фибра стеклянная"
+          },
+          "image": "https://uralarmaprom.ru/d/steklofibra.jpg"
+        }
+      ],
+      "image": "https://kzmc.kz/media/uploads/images/Stalnaya_sterjnevaya_armaturaA500_kategoriya.jpg"
+    },
+    {
+      "id": "c24",
+      "name": {
+        "ru": "Опалубочные системы",
+        "kk": "Қалып жүйелері"
+      },
+      "items": [
+        {
+          "id": "c24-001",
+          "name": {
+            "ru": "Щитовая опалубка"
+          },
+          "image": "https://kz.all.biz/img/kz/catalog/470188.jpeg"
+        },
+        {
+          "id": "c24-002",
+          "name": {
+            "ru": "Крупнощитовая опалубка"
+          },
+          "image": "https://fora-systems.ru/uploads/posts/2023-07/dsc04037.webp"
+        },
+        {
+          "id": "c24-003",
+          "name": {
+            "ru": "Мелкощитовая опалубка"
+          },
+          "image": "https://p-b-s.ru/wp-content/uploads/2016/09/%D0%9C%D0%A9%D0%9E-%D1%86%D0%B8%D0%BD%D0%BA.png"
+        },
+        {
+          "id": "c24-004",
+          "name": {
+            "ru": "Балочно-ригельная опалубка"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-BPBFdvHYYYR6prauvy7rQz_6OQ_IgyUZgwdYFdUZYFH6czwp-Uln65M&s=10"
+        },
+        {
+          "id": "c24-005",
+          "name": {
+            "ru": "Опалубка перекрытий"
+          },
+          "image": "https://bazisholding.ru/upload/medialibrary/0a2/mma75ziscq26je40s059fd6g480g9u67.jpeg"
+        },
+        {
+          "id": "c24-006",
+          "name": {
+            "ru": "Опалубка колонн"
+          },
+          "image": "https://images.satu.kz/146843668_w640_h640_opalubka-kolonn-s.jpg"
+        },
+        {
+          "id": "c24-007",
+          "name": {
+            "ru": "Опалубка стен"
+          },
+          "image": "https://absnab.com/image/cache/catalog/lesa/2_melkoschitovaja-800x800.jpg"
+        },
+        {
+          "id": "c24-008",
+          "name": {
+            "ru": "Опалубка фундаментов"
+          },
+          "image": "https://vstgp.ru/uploads/images/4544a417-9797-4b20-861e-60d58e6508ef.png"
+        },
+        {
+          "id": "c24-009",
+          "name": {
+            "ru": "Фанера ламинированная"
+          },
+          "image": "https://st44.stpulscen.ru/images/product/486/899/585_original.jpg"
+        },
+        {
+          "id": "c24-010",
+          "name": {
+            "ru": "Балки опалубочные"
+          },
+          "image": "https://vstgp.ru/uploads/page/8402/%D0%B1%D0%B0%D0%BB%D0%BA%D0%B8.jpg"
+        },
+        {
+          "id": "c24-011",
+          "name": {
+            "ru": "Телескопические стойки"
+          },
+          "image": "https://gora-nn.ru/assets/images/products/nizhnijnovgorod/prodazha/opalubka/balochnaya/stojka_teleskop/1409915546_opalubka_dly_monolitnogo_perekritiy.png"
+        },
+        {
+          "id": "c24-012",
+          "name": {
+            "ru": "Унивилки"
+          },
+          "image": "https://images.satu.kz/194216173_w200_h200_univilka-usilennaya.jpg"
+        },
+        {
+          "id": "c24-013",
+          "name": {
+            "ru": "Треноги"
+          },
+          "image": "https://www.pergam.ru/img/products/super/tripod_cut.png"
+        },
+        {
+          "id": "c24-014",
+          "name": {
+            "ru": "Замки опалубочные"
+          },
+          "image": "https://opalubka-gamma.com/wp-content/uploads/2020/03/www.tehnobm.ru-zamok2.jpg"
+        },
+        {
+          "id": "c24-015",
+          "name": {
+            "ru": "Стяжные винты"
+          }
+        },
+        {
+          "id": "c24-016",
+          "name": {
+            "ru": "Гайки и шайбы опалубочные"
+          }
+        },
+        {
+          "id": "c24-017",
+          "name": {
+            "ru": "Комплектующие опалубки"
+          },
+          "image": "https://osnova-36.ru/files/images/cache/Goods/Good4/b44140671c-1.jpg"
+        }
+      ],
+      "image": "https://kz.all.biz/img/kz/catalog/470188.jpeg"
+    },
+    {
+      "id": "c25",
+      "name": {
+        "ru": "Леса и строительные конструкции временного назначения",
+        "kk": "Тіреулер және уақытша құрылыс конструкциялары"
+      },
+      "items": [
+        {
+          "id": "c25-001",
+          "name": {
+            "ru": "Рамные леса"
+          },
+          "image": "https://bezopasnik.info/wp-content/uploads/2022/12/ramnye-lesa.png"
+        },
+        {
+          "id": "c25-002",
+          "name": {
+            "ru": "Клиновые леса"
+          },
+          "image": "https://lesa-snab.ru/upload/iblock/806/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BB.jpg"
+        },
+        {
+          "id": "c25-003",
+          "name": {
+            "ru": "Хомутовые леса"
+          }
+        },
+        {
+          "id": "c25-004",
+          "name": {
+            "ru": "Ригельные леса"
+          },
+          "image": "https://st26.stpulscen.ru/images/product/235/273/775_original.jpg"
+        },
+        {
+          "id": "c25-005",
+          "name": {
+            "ru": "Вышки-туры"
+          },
+          "image": "https://images.satu.kz/236818893_w600_h600_vyshka-tura-naznachenie-i.jpg"
+        },
+        {
+          "id": "c25-006",
+          "name": {
+            "ru": "Строительные подмости"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/c_pad/q_auto/f_auto/w_1000/h_1000/v1785769240/lmcode/uIho7x5WT0GW3JHv7jdWkw/98342883_01.png"
+        },
+        {
+          "id": "c25-007",
+          "name": {
+            "ru": "Лестницы строительные"
+          },
+          "image": "https://images.satu.kz/89222564_w640_h640_89222564.jpg"
+        },
+        {
+          "id": "c25-008",
+          "name": {
+            "ru": "Ограждения строительные"
+          },
+          "image": "https://images.satu.kz/200902666_w300_h300_mobilnye-stroitelnye-ograzhdeniya.jpg"
+        },
+        {
+          "id": "c25-009",
+          "name": {
+            "ru": "Защитные сетки"
+          },
+          "image": "https://monolit-monolit.ru/upload/iblock/d09/d09364d0cf27c87390c47a849400bbc4.jpg"
+        },
+        {
+          "id": "c25-010",
+          "name": {
+            "ru": "Навесы защитные"
+          }
+        },
+        {
+          "id": "c25-011",
+          "name": {
+            "ru": "Временные ограждения"
+          },
+          "image": "https://apexgr.ru/upload/iblock/359/tam7j90xunwj5dr243ea42inbx053ecc.webp"
+        },
+        {
+          "id": "c25-012",
+          "name": {
+            "ru": "Временные бытовки"
+          }
+        }
+      ],
+      "image": "https://bezopasnik.info/wp-content/uploads/2022/12/ramnye-lesa.png"
+    },
+    {
+      "id": "c26",
+      "name": {
+        "ru": "Геосинтетика и дорожные материалы",
+        "kk": "Геосинтетика және жол материалдары"
+      },
+      "items": [
+        {
+          "id": "c26-001",
+          "name": {
+            "ru": "Геотекстиль"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZfcsB4vIJhmDI_qRJL8IhwDl8dSYugI-FOYepOiODK_1wMyE8-px-DZY&s=10"
+        },
+        {
+          "id": "c26-002",
+          "name": {
+            "ru": "Георешётка"
+          },
+          "image": "https://www.geotx.ru/images/geotx.ru/thumbs/246/wot_webp2000xautox85x3/product_photo_1_georeshetka_obemnaya_210h210_150mm_3d4bc9647ad17b_f7acc60de4cda37682cbaef829b631ce.webp"
+        },
+        {
+          "id": "c26-003",
+          "name": {
+            "ru": "Геомембрана"
+          },
+          "image": "https://ptkor.ru/upload/iblock/3b4/vq0cl2lw8floh8n34suqmp4h6myygf69/01060085.jpg"
+        },
+        {
+          "id": "c26-004",
+          "name": {
+            "ru": "Геосетка"
+          },
+          "image": "https://cdn.insales-shop.ru/images/products/1/7128/413973464/Georeshetka_Armateks_2020.jpg"
+        },
+        {
+          "id": "c26-005",
+          "name": {
+            "ru": "Геокомпозит"
+          },
+          "image": "https://st33.stpulscen.ru/images/product/597/981/468_medium3.jpg"
+        },
+        {
+          "id": "c26-006",
+          "name": {
+            "ru": "Геомат"
+          }
+        },
+        {
+          "id": "c26-007",
+          "name": {
+            "ru": "Геоячейки"
+          },
+          "image": "https://www.ruscompozit.com/upload/iblock/7bc/7bc649db921965b052eccc9f87d8a555.jpg"
+        },
+        {
+          "id": "c26-008",
+          "name": {
+            "ru": "Геоматы противоэрозионные"
+          },
+          "image": "https://st33.stpulscen.ru/images/product/597/223/993_original.jpg"
+        },
+        {
+          "id": "c26-009",
+          "name": {
+            "ru": "Дорожная сетка"
+          },
+          "image": "https://st2.stpulscen.ru/images/product/632/830/956_original.jpg"
+        },
+        {
+          "id": "c26-010",
+          "name": {
+            "ru": "Дорожные плиты"
+          },
+          "image": "https://st14.stpulscen.ru/images/product/619/866/500_original.jpg"
+        },
+        {
+          "id": "c26-011",
+          "name": {
+            "ru": "Асфальтобетон"
+          },
+          "image": "https://asfalt-499.ru/wp-content/uploads/2026/05/2-1.webp"
+        },
+        {
+          "id": "c26-012",
+          "name": {
+            "ru": "Битум"
+          },
+          "image": "https://images.satu.kz/207949696_w1280_h640_207949696.jpg"
+        },
+        {
+          "id": "c26-013",
+          "name": {
+            "ru": "Битумная эмульсия"
+          },
+          "image": "https://images.satu.kz/207949696_w1280_h640_207949696.jpg"
+        },
+        {
+          "id": "c26-014",
+          "name": {
+            "ru": "Дорожные мастики"
+          },
+          "image": "https://mastika.biz/wp-content/uploads/2024/03/%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F_.jpg"
+        },
+        {
+          "id": "c26-015",
+          "name": {
+            "ru": "Дорожные герметики"
+          },
+          "image": "https://images.satu.kz/246385710_w640_h640_gidroizolyatsionnaya-mastika-taikor.jpg"
+        },
+        {
+          "id": "c26-016",
+          "name": {
+            "ru": "Дорожные бордюры"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyvSkW_p6mQyMvpPBe3aA0Hk2-2H3cKm4stazGk95znYl1OSCeesUmUe9R&s=10"
+        },
+        {
+          "id": "c26-017",
+          "name": {
+            "ru": "Дорожные знаки"
+          },
+          "image": "https://images.satu.kz/168858457_w640_h320_dorozhnye-znaki.jpg"
+        },
+        {
+          "id": "c26-018",
+          "name": {
+            "ru": "Сигнальные столбики"
+          },
+          "image": "https://images.satu.kz/235617751_w640_h640_parkovochnye-stolbiki-ankernye.jpg"
+        },
+        {
+          "id": "c26-019",
+          "name": {
+            "ru": "Барьерные ограждения"
+          },
+          "image": "https://images.satu.kz/135353173_w640_h640_dorozhnoe-barernoe-ograzhdenie.jpg"
+        },
+        {
+          "id": "c26-020",
+          "name": {
+            "ru": "Материалы для укрепления откосов"
+          },
+          "image": "https://geo-sm.ru/wp-content/uploads/iz-interneta-2_large.jpg"
+        }
+      ],
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZfcsB4vIJhmDI_qRJL8IhwDl8dSYugI-FOYepOiODK_1wMyE8-px-DZY&s=10"
+    },
+    {
+      "id": "c27",
+      "name": {
+        "ru": "Асфальт и битумные материалы",
+        "kk": "Асфальт және битум материалдары"
+      },
+      "items": [
+        {
+          "id": "c27-001",
+          "name": {
+            "ru": "Асфальтобетон горячий"
+          },
+          "image": "https://asfalt-kachestvo.ru/news/images/sostav-goryachij-asfalt.jpg"
+        },
+        {
+          "id": "c27-002",
+          "name": {
+            "ru": "Асфальтобетон холодный"
+          },
+          "image": "https://st25.stpulscen.ru/images/product/357/634/882_original.jpg"
+        },
+        {
+          "id": "c27-003",
+          "name": {
+            "ru": "Щебёночно-мастичный асфальтобетон"
+          },
+          "image": "https://nerudbeton.ru/thumb/2/TnDMqP0HMKw7P1cK_ZFEkQ/r/d/shchebenochno-mastichnyj_asfalt_shchma.jpg"
+        },
+        {
+          "id": "c27-004",
+          "name": {
+            "ru": "Литой асфальт"
+          },
+          "image": "https://www.npfselena.ru/wp-content/uploads/2020/07/%D0%9B%D0%B8%D1%82%D0%B0%D1%8F-%D0%B0%D1%81%D1%84%D0%B0%D0%BB%D1%8C%D1%82%D0%BE%D0%B1%D0%B5%D1%82%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D0%BC%D0%B5%D1%81%D1%8C.jpg"
+        },
+        {
+          "id": "c27-005",
+          "name": {
+            "ru": "Битум дорожный"
+          },
+          "image": "https://images.satu.kz/207949696_w1280_h640_207949696.jpg"
+        },
+        {
+          "id": "c27-006",
+          "name": {
+            "ru": "Битум строительный"
+          },
+          "image": "https://asiastal.kz/upload/iblock/134/134c1036d5b313640387b2cccf01a13a.jpg"
+        },
+        {
+          "id": "c27-007",
+          "name": {
+            "ru": "Модифицированный битум"
+          }
+        },
+        {
+          "id": "c27-008",
+          "name": {
+            "ru": "Битумная эмульсия"
+          }
+        },
+        {
+          "id": "c27-009",
+          "name": {
+            "ru": "Битумные праймеры"
+          },
+          "image": "https://images.satu.kz/218858324_w640_h640_218858324.jpg"
+        },
+        {
+          "id": "c27-010",
+          "name": {
+            "ru": "Битумные мастики"
+          },
+          "image": "https://images.satu.kz/207949690_w1280_h640_207949690.jpg"
+        }
+      ],
+      "image": "https://asfalt-kachestvo.ru/news/images/sostav-goryachij-asfalt.jpg"
+    },
+    {
+      "id": "c28",
+      "name": {
+        "ru": "Водоснабжение и канализация",
+        "kk": "Сумен жабдықтау және кәріз"
+      },
+      "items": [
+        {
+          "id": "c28-001",
+          "name": {
+            "ru": "Трубы ПНД"
+          },
+          "image": "https://trans-plast.kz/wp-content/uploads/2025/01/125%D0%BC%D0%BC.jpg"
+        },
+        {
+          "id": "c28-002",
+          "name": {
+            "ru": "Трубы ПВХ"
+          },
+          "image": "https://vbassein.kz/storage/2026/01/13/07fa6fff51fcfed183282b61bf43d10708cc7a77.jpg"
+        },
+        {
+          "id": "c28-003",
+          "name": {
+            "ru": "Трубы НПВХ"
+          },
+          "image": "https://st44.stpulscen.ru/images/product/486/754/023_original.jpg"
+        },
+        {
+          "id": "c28-004",
+          "name": {
+            "ru": "Трубы ПП"
+          },
+          "image": "https://teplopol.kz/upload/iblock/308/3089b4c6f0bbdfa56a324ca65fcc3a8b.jpg"
+        },
+        {
+          "id": "c28-005",
+          "name": {
+            "ru": "Трубы ППР"
+          },
+          "image": "https://www.jakko.kz/upload/iblock/a4c/_-_.png"
+        },
+        {
+          "id": "c28-006",
+          "name": {
+            "ru": "Трубы стальные"
+          },
+          "image": "https://metallsantehgroup.ru/images/stalnaya_truba_s_antikorroziynymi_svoystvami.jpg"
+        },
+        {
+          "id": "c28-007",
+          "name": {
+            "ru": "Трубы чугунные"
+          },
+          "image": "https://beone.kz/wp-content/uploads/2023/06/2611000_truba_chugunnaya_kanalizacionnaya.jpg"
+        },
+        {
+          "id": "c28-008",
+          "name": {
+            "ru": "Трубы полиэтиленовые"
+          },
+          "image": "https://st44.stpulscen.ru/images/product/488/779/226_original.jpg"
+        },
+        {
+          "id": "c28-009",
+          "name": {
+            "ru": "Фитинги"
+          },
+          "image": "https://trans-plast.kz/wp-content/uploads/2025/03/%D0%9A%D0%BE%D0%BC%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D1%84%D0%B8%D1%82%D0%B8%D0%BD%D0%B3%D0%B8.webp"
+        },
+        {
+          "id": "c28-010",
+          "name": {
+            "ru": "Муфты"
+          },
+          "image": "https://www.profbau.ru/api/uploads/EAAA_62_F2_F54_E_4_D32_A3_D8_15_E2_FCE_3_C95_F_e0d7e1abec.jpeg"
+        },
+        {
+          "id": "c28-011",
+          "name": {
+            "ru": "Отводы"
+          },
+          "image": "https://piplus.kz/files/products/97559650783251116833.300x300.jpg"
+        },
+        {
+          "id": "c28-012",
+          "name": {
+            "ru": "Тройники"
+          },
+          "image": "https://piplus.kz/files/products/troinik-pnd-5.800x600.jpg"
+        },
+        {
+          "id": "c28-013",
+          "name": {
+            "ru": "Переходы"
+          },
+          "image": "https://stvybor.ru/components/com_jshopping/files/popular/perehod.jpg"
+        },
+        {
+          "id": "c28-014",
+          "name": {
+            "ru": "Фланцы"
+          },
+          "image": "https://images.satu.kz/84213941_w1280_h640_84213941.jpg"
+        },
+        {
+          "id": "c28-015",
+          "name": {
+            "ru": "Задвижки"
+          },
+          "image": "https://piplus.kz/files/products/360266300_w640_h640_zadvizhka-chugunnaya-ru1016.300x300.jpg"
+        },
+        {
+          "id": "c28-016",
+          "name": {
+            "ru": "Клапаны"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV_dQZuZ2_aNoQvXnNRmYFJrRoOff5BCAkZ0F-MfmKhw&s=10"
+        },
+        {
+          "id": "c28-017",
+          "name": {
+            "ru": "Запорная арматура"
+          },
+          "image": "https://www.chelarm.ru/zadvizhki-na-sait.jpg"
+        },
+        {
+          "id": "c28-018",
+          "name": {
+            "ru": "Счётчики воды"
+          },
+          "image": "https://albo.kz/upload/iblock/4a3/osvh_25_neptun.jpg"
+        },
+        {
+          "id": "c28-019",
+          "name": {
+            "ru": "Насосы"
+          }
+        },
+        {
+          "id": "c28-020",
+          "name": {
+            "ru": "Насосные станции"
+          },
+          "image": "https://ivan-company.kz/wp-content/uploads/2019/10/nasosnaya-stantsiya-dlya-sistem-pozharotusheniya-.jpg"
+        },
+        {
+          "id": "c28-021",
+          "name": {
+            "ru": "Гидроаккумуляторы"
+          },
+          "image": "https://images.satu.kz/240369540_w640_h640_nasosnaya-stantsiya-asv-80024n.jpg"
+        },
+        {
+          "id": "c28-022",
+          "name": {
+            "ru": "Фильтры воды"
+          },
+          "image": "https://www.barrier.kz/upload/dev2fun_opengraph/93f/kgw6vsni6l1qo9w4e38kampcxq0zlosj.png"
+        },
+        {
+          "id": "c28-023",
+          "name": {
+            "ru": "Коллекторы"
+          },
+          "image": "https://teplopol.kz/upload/iblock/f82/f825ca3680f39500122c4548dda51ea0.jpg"
+        },
+        {
+          "id": "c28-024",
+          "name": {
+            "ru": "Резервуары"
+          },
+          "image": "https://uralneftemash.com/wp-content/uploads/2019/12/%D0%A0%D0%A7%D0%922.jpg"
+        },
+        {
+          "id": "c28-025",
+          "name": {
+            "ru": "Ёмкости"
+          },
+          "image": "https://www.emkosti-online.ru/upload/uf/3b9/3b9b415410058cecae8e77ea111a542f.png"
+        },
+        {
+          "id": "c28-026",
+          "name": {
+            "ru": "Канализационные люки"
+          },
+          "image": "https://st5.stpulscen.ru/images/product/538/581/049_original.png"
+        },
+        {
+          "id": "c28-027",
+          "name": {
+            "ru": "Канализационные трубы"
+          },
+          "image": "https://sb.kz/cms/uploads/images/DSC_4172_%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80.jpg"
+        },
+        {
+          "id": "c28-028",
+          "name": {
+            "ru": "Дренажные трубы"
+          },
+          "image": "https://images.satu.kz/222209821_w640_h640_222209821.jpg"
+        },
+        {
+          "id": "c28-029",
+          "name": {
+            "ru": "Сифоны"
+          },
+          "image": "https://kit-shop.kz/upload/iblock/400/A40092.png"
+        },
+        {
+          "id": "c28-030",
+          "name": {
+            "ru": "Трапы"
+          },
+          "image": "https://kzmc.kz/media/uploads/images/12_TowHuem.jpg"
+        }
+      ],
+      "image": "https://trans-plast.kz/wp-content/uploads/2025/01/125%D0%BC%D0%BC.jpg"
+    },
+    {
+      "id": "c29",
+      "name": {
+        "ru": "Отопление и теплоснабжение",
+        "kk": "Жылыту және жылумен жабдықтау"
+      },
+      "items": [
+        {
+          "id": "c29-001",
+          "name": {
+            "ru": "Радиаторы"
+          },
+          "image": "https://mir-kotlov.kz/wp-content/uploads/2018/03/%D1%80%D0%B0%D0%B4%D0%B8%D0%B0%D1%82%D0%BE%D1%80-%D0%BF%D1%80%D0%BE%D0%B7%D1%80%D0%B0%D1%87%D0%BD%D1%8B%D0%B9.png"
+        },
+        {
+          "id": "c29-002",
+          "name": {
+            "ru": "Конвекторы"
+          },
+          "image": "https://images.satu.kz/86604297_w300_h300_konvektor-resanta-ok-2000sn.jpg"
+        },
+        {
+          "id": "c29-003",
+          "name": {
+            "ru": "Трубы отопления"
+          },
+          "image": "https://images.satu.kz/215423789_w640_h640_truby-besshovnye.jpg"
+        },
+        {
+          "id": "c29-004",
+          "name": {
+            "ru": "Котлы газовые"
+          },
+          "image": "https://salamat.com.kz/wp-content/uploads/2024/04/img_3400.jpg"
+        },
+        {
+          "id": "c29-005",
+          "name": {
+            "ru": "Котлы электрические"
+          },
+          "image": "https://tssp.kz/_ipx/f_webp&s_400x400/https://storage.tssp.kz/uploads/2/images/wDLJAV11.jpg"
+        },
+        {
+          "id": "c29-006",
+          "name": {
+            "ru": "Котлы твердотопливные"
+          },
+          "image": "https://kotlof.kz/upload/resize_cache/webp/iblock/c82/n1t8um5b0iuekvpmbnpzzkyznuusxsc6.webp"
+        },
+        {
+          "id": "c29-007",
+          "name": {
+            "ru": "Теплообменники"
+          },
+          "image": "https://termopartner.ru/upload/iblock/bc4/kqort3a821sp833zlua3zgoy1etbzz2e/d42c064860106a8abd36593700fb726c.jpg"
+        },
+        {
+          "id": "c29-008",
+          "name": {
+            "ru": "Тепловые пункты"
+          },
+          "image": "https://teploobmen.ru/upload/resize_cache/webp/upload/medialibrary/4d7/4d7db2469d31d9d617bf8d9f247af693.webp"
+        },
+        {
+          "id": "c29-009",
+          "name": {
+            "ru": "Циркуляционные насосы"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/c_pad/q_auto/f_auto/w_1000/h_1000/v1761046036/lmcode/t8ege4aEUUiz40OuX5-bLw/13715072.png"
+        },
+        {
+          "id": "c29-010",
+          "name": {
+            "ru": "Расширительные баки"
+          },
+          "image": "https://gazovikperm.ru/content/images/rasshiritelnyie-baki.jpg"
+        },
+        {
+          "id": "c29-011",
+          "name": {
+            "ru": "Коллекторные группы"
+          },
+          "image": "https://nurai-invest.kz/wp-content/uploads/2025/10/6130575da01411f0ad4c9c6b0005eb9b_6130575ea01411f0ad4c9c6b0005eb9b.jpg"
+        },
+        {
+          "id": "c29-012",
+          "name": {
+            "ru": "Термостаты"
+          },
+          "image": "https://www.stron-parts.ru/files/image/news/127/-1.png"
+        },
+        {
+          "id": "c29-013",
+          "name": {
+            "ru": "Термоголовки"
+          },
+          "image": "https://progreem.by/upload/dev2fun.imagecompress/webp/medialibrary/b4f/3opfs6tuuskimkh1xzwgrbelrd8cijkw/termogolovka_2.webp"
+        },
+        {
+          "id": "c29-014",
+          "name": {
+            "ru": "Запорная арматура"
+          },
+          "image": "https://nelikvidi.kz/upload/iblock/ba5/ek4c4ogzszxgwgyjnq6m5u02chx0v0u2.jpg"
+        },
+        {
+          "id": "c29-015",
+          "name": {
+            "ru": "Тепловая изоляция труб"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-a/c1000/6460901746.jpg"
+        },
+        {
+          "id": "c29-016",
+          "name": {
+            "ru": "Системы тёплого пола"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIIsUWmWTTZrGZRNWIky94kW44TJIfLnY-TKyVVkRyF8uQud1Qsm62IzmU&s=10"
+        },
+        {
+          "id": "c29-017",
+          "name": {
+            "ru": "Греющий кабель"
+          },
+          "image": "https://samoreg.ru/upload/iblock/83f/gk_bl_2.jpg"
+        },
+        {
+          "id": "c29-018",
+          "name": {
+            "ru": "Комплектующие отопительных систем"
+          }
+        }
+      ],
+      "image": "https://mir-kotlov.kz/wp-content/uploads/2018/03/%D1%80%D0%B0%D0%B4%D0%B8%D0%B0%D1%82%D0%BE%D1%80-%D0%BF%D1%80%D0%BE%D0%B7%D1%80%D0%B0%D1%87%D0%BD%D1%8B%D0%B9.png"
+    },
+    {
+      "id": "c30",
+      "name": {
+        "ru": "Вентиляция и кондиционирование",
+        "kk": "Желдету және кондиционерлеу"
+      },
+      "items": [
+        {
+          "id": "c30-001",
+          "name": {
+            "ru": "Воздуховоды оцинкованные"
+          },
+          "image": "https://roncogroup.ru/wp-content/uploads/photo_2025-07-16_18-56-40-300x300.jpg"
+        },
+        {
+          "id": "c30-002",
+          "name": {
+            "ru": "Воздуховоды нержавеющие"
+          },
+          "image": "https://akvilon.eu/content/images/kantaina_ventilacija_shapka.jpg"
+        },
+        {
+          "id": "c30-003",
+          "name": {
+            "ru": "Воздуховоды пластиковые"
+          }
+        },
+        {
+          "id": "c30-004",
+          "name": {
+            "ru": "Гибкие воздуховоды"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNEFtDGRuIftCq05lW2UXCBNRWl3gLRxBxVejQ9nxbQQ&s=10"
+        },
+        {
+          "id": "c30-005",
+          "name": {
+            "ru": "Фасонные изделия"
+          },
+          "image": "https://climatcon.ru/upload/images/4579239-9.jpg?v=2026"
+        },
+        {
+          "id": "c30-006",
+          "name": {
+            "ru": "Вентиляционные решётки"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyLus22aGX82otAzH4kHooMNYp0XfvY4h980NsrYzObhiEQo96vHDzwKXy&s=10"
+        },
+        {
+          "id": "c30-007",
+          "name": {
+            "ru": "Диффузоры"
+          },
+          "image": "https://images.satu.kz/218602785_w640_h640_218602785.jpg"
+        },
+        {
+          "id": "c30-008",
+          "name": {
+            "ru": "Анемостаты"
+          },
+          "image": "https://cdn.poryadok.ru/upload/resize_cache/iblock/866/440_440_1/86664670de4a69002a698d95bb7c5e8a.jpg"
+        },
+        {
+          "id": "c30-009",
+          "name": {
+            "ru": "Вентиляторы"
+          },
+          "image": "https://images.satu.kz/242455687_w640_h2048_sada.png?fresh=1&PIMAGE_ID=242455687"
+        },
+        {
+          "id": "c30-010",
+          "name": {
+            "ru": "Промышленные вентиляторы"
+          },
+          "image": "https://st13.stpulscen.ru/images/product/626/438/435_original.jpeg"
+        },
+        {
+          "id": "c30-011",
+          "name": {
+            "ru": "Вытяжные установки"
+          }
+        },
+        {
+          "id": "c30-012",
+          "name": {
+            "ru": "Приточные установки"
+          }
+        },
+        {
+          "id": "c30-013",
+          "name": {
+            "ru": "Приточно-вытяжные установки"
+          },
+          "image": "https://vcg.org.kz/uploads/pr-slider/pritochki/RW.jpg"
+        },
+        {
+          "id": "c30-014",
+          "name": {
+            "ru": "Рекуператоры"
+          },
+          "image": "https://4elements.md/images/blog/1242/%D0%B1%D0%BB%D0%BE%D0%B3_%D1%80%D0%B5%D0%BA%D1%83%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80.png"
+        },
+        {
+          "id": "c30-015",
+          "name": {
+            "ru": "Фильтры вентиляционные"
+          },
+          "image": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfOBFjSz8QXlYRY5ItfqQjwyh8-Pe2bMwxLnq640zt-zATese1KBFDZZHNrRTMzV3eHMQThOB_76ohIaxn-TRgi9-6wfBj5oeV6mZkZ4Me7f6sOFcWOuMd6bjiDWdiApig_2eS8?key=jcxmw_VXPHp7vYUQ6yFnDGYR"
+        },
+        {
+          "id": "c30-016",
+          "name": {
+            "ru": "Фильтры жировые"
+          },
+          "image": "https://images.satu.kz/187799312_w640_h320_filtr-zhirovoj-dlya.jpg"
+        },
+        {
+          "id": "c30-017",
+          "name": {
+            "ru": "Фильтры угольные"
+          },
+          "image": "https://shop-almaty.kz/files/products/ox_15215653501.800x600w.jpg?8bbd799415dee5f6d15ebf2a2022a712"
+        },
+        {
+          "id": "c30-018",
+          "name": {
+            "ru": "Фильтры HEPA"
+          },
+          "image": "https://images.satu.kz/93307161_w1280_h640_93307161.jpg"
+        },
+        {
+          "id": "c30-019",
+          "name": {
+            "ru": "Шумоглушители"
+          },
+          "image": "https://images.satu.kz/226374742_w300_h300_shumoglushitel-trubchatyj-gtpt.jpg"
+        },
+        {
+          "id": "c30-020",
+          "name": {
+            "ru": "Клапаны воздушные"
+          },
+          "image": "https://st23.stpulscen.ru/images/product/545/913/116_original.jpg"
+        },
+        {
+          "id": "c30-021",
+          "name": {
+            "ru": "Противопожарные клапаны"
+          },
+          "image": "https://images.satu.kz/236347168_w300_h300_klapan-ognezaderzhivayuschij-fks-1m60-100np-fs230-no.jpg"
+        },
+        {
+          "id": "c30-022",
+          "name": {
+            "ru": "Кондиционеры"
+          },
+          "image": "https://climatmarket96.ru/wa-data/public/shop/products/55/10/21055/images/42509/42509.520.jpg"
+        },
+        {
+          "id": "c30-023",
+          "name": {
+            "ru": "Чиллеры"
+          },
+          "image": "https://ivan-company.kz/wp-content/uploads/2019/09/chiller-shivaki.jpg"
+        },
+        {
+          "id": "c30-024",
+          "name": {
+            "ru": "Фанкойлы"
+          },
+          "image": "https://mdv-aircond.ru/upload/iblock/f34/of60lspu303x9w6eu09hac130avkoqoo.png"
+        },
+        {
+          "id": "c30-025",
+          "name": {
+            "ru": "Комплектующие HVAC"
+          },
+          "image": "https://skomplekt.ru/files/uploads/product_105983/SK-16-B3-main_thumb.webp"
+        }
+      ],
+      "image": "https://roncogroup.ru/wp-content/uploads/photo_2025-07-16_18-56-40-300x300.jpg"
+    },
+    {
+      "id": "c31",
+      "name": {
+        "ru": "Электротехнические материалы",
+        "kk": "Электротехникалық материалдар"
+      },
+      "items": [
+        {
+          "id": "c31-001",
+          "name": {
+            "ru": "Кабель силовой"
+          },
+          "image": "https://kazkabel.kz/wp-content/uploads/kek/2024/05/kabel-silovoj-mednoj-zhiloj.webp"
+        },
+        {
+          "id": "c31-002",
+          "name": {
+            "ru": "Кабель контрольный"
+          },
+          "image": "https://kazkabel.kz/wp-content/uploads/kek/2026/02/kabeli-kontrolnye-kvvg.webp"
+        },
+        {
+          "id": "c31-003",
+          "name": {
+            "ru": "Кабель информационный"
+          },
+          "image": "https://images.satu.kz/133165806_w1280_h640_133165806.jpg"
+        },
+        {
+          "id": "c31-004",
+          "name": {
+            "ru": "Кабель оптоволоконный"
+          },
+          "image": "https://www.ekk.by/files/page/2246/opticheskiy-kabel-1.jpg"
+        },
+        {
+          "id": "c31-005",
+          "name": {
+            "ru": "Кабель огнестойкий"
+          },
+          "image": "https://kabel-s.ru/upload/iblock/d68/d6881604bda2d0b396005557945460e9.jpg"
+        },
+        {
+          "id": "c31-006",
+          "name": {
+            "ru": "Провода электрические"
+          },
+          "image": "https://qc-s.kz/images/kabeli-i-provoda.webp"
+        },
+        {
+          "id": "c31-007",
+          "name": {
+            "ru": "Кабельные лотки"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/v1584367299/lmcode/AepH7Meg0Ey-qHMHZb460Q/82466440.png"
+        },
+        {
+          "id": "c31-008",
+          "name": {
+            "ru": "Кабельные лестницы"
+          },
+          "image": "https://images.satu.kz/100362940_w300_h300_lotok-lestnichnyj-506003000.jpg"
+        },
+        {
+          "id": "c31-009",
+          "name": {
+            "ru": "Кабельные короба"
+          },
+          "image": "https://images.satu.kz/115733519_w640_h640_ta-gn-80x40-korob.jpg"
+        },
+        {
+          "id": "c31-010",
+          "name": {
+            "ru": "Кабельные каналы"
+          },
+          "image": "https://static.systeme.ru/KGz6SJK8JHP2blxnmxAOOMyhOrlUrgyXk3uDLYTN.png"
+        },
+        {
+          "id": "c31-011",
+          "name": {
+            "ru": "Гофротрубы"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGxo2uSMBlFODnhBRyT62Nu_oGGKz3VvgHFYWOyiZCrYyutu2fpVkUccun&s=10"
+        },
+        {
+          "id": "c31-012",
+          "name": {
+            "ru": "Металлорукава"
+          },
+          "image": "https://images.satu.kz/232261166_w1280_h640_232261166.jpg"
+        },
+        {
+          "id": "c31-013",
+          "name": {
+            "ru": "Электрические щиты"
+          },
+          "image": "https://3phases.ru/wp-content/uploads/2025/09/elektroschit-01.webp"
+        },
+        {
+          "id": "c31-014",
+          "name": {
+            "ru": "Автоматические выключатели"
+          },
+          "image": "https://schneider-shop.kz/wp-content/uploads/2026/06/af231eda-0ca2-487d-a7c9-a6851cb6ab8d-1.jpg"
+        },
+        {
+          "id": "c31-015",
+          "name": {
+            "ru": "УЗО"
+          },
+          "image": "https://220volt.kz/assets/images/products/23122/webp_m/fda8ca3d86b011dbaccc0016179d76fb-c7cec094e78011ed980ca8a159676602.webp"
+        },
+        {
+          "id": "c31-016",
+          "name": {
+            "ru": "Дифференциальные автоматы"
+          },
+          "image": "https://voltmaster.kz/assets/images/products/2352/5ef0afbaecd2e09bff533101.jpg"
+        },
+        {
+          "id": "c31-017",
+          "name": {
+            "ru": "Контакторы"
+          },
+          "image": "https://file.dek.ru/catalog/images/3285701.jpeg"
+        },
+        {
+          "id": "c31-018",
+          "name": {
+            "ru": "Реле"
+          },
+          "image": "https://sintera.info/wp-content/uploads/2026/09/owen-foto-promezhutochnie_rele_kippribor.png"
+        },
+        {
+          "id": "c31-019",
+          "name": {
+            "ru": "Рубильники"
+          },
+          "image": "https://electrocontrol.com.ua/productimages/8627/mnv10-2-025-vykluchatel-nagruzki-mini-rubilnik-vn-32-2r-25a-iek.jpg"
+        },
+        {
+          "id": "c31-020",
+          "name": {
+            "ru": "Трансформаторы"
+          },
+          "image": "https://eg-ltd.com.ua/wp-content/uploads/2023/01/20230328_112134-removebg-preview-e1683101671931.png"
+        },
+        {
+          "id": "c31-021",
+          "name": {
+            "ru": "Распределительные устройства"
+          },
+          "image": "https://leg.co.ua/images/oborudovanie/kru/1/kru.jpg"
+        },
+        {
+          "id": "c31-022",
+          "name": {
+            "ru": "Розетки"
+          },
+          "image": "https://static.akvilon.kz/img/p/original/757/757a3758-ec34-11ea-cf9d-049226b83346_0.webp"
+        },
+        {
+          "id": "c31-023",
+          "name": {
+            "ru": "Выключатели"
+          },
+          "image": "https://gqgroup.kz/uploads/posts/2024-07/1721131910_gq-16.jpg"
+        },
+        {
+          "id": "c31-024",
+          "name": {
+            "ru": "Электромонтажные коробки"
+          },
+          "image": "https://tipdoma.com/wp-content/uploads/2020/11/f30382b5ba8ebe0dc5a3841c1e482cc9.jpg"
+        },
+        {
+          "id": "c31-025",
+          "name": {
+            "ru": "Клеммы"
+          },
+          "image": "https://220volt.kz/assets/images/products/33071/a80ebdb065aa11dc8a670018717833b6-5a36d78cabb711eeb85ad45d6428d71f.jpg"
+        },
+        {
+          "id": "c31-026",
+          "name": {
+            "ru": "Наконечники"
+          }
+        },
+        {
+          "id": "c31-027",
+          "name": {
+            "ru": "Заземление"
+          }
+        },
+        {
+          "id": "c31-028",
+          "name": {
+            "ru": "Молниезащита"
+          },
+          "image": "https://ezetek.ru/upload/iblock/b2f/aqbw8wsfe81hu0560hd44htnlek1uib0.png"
+        },
+        {
+          "id": "c31-029",
+          "name": {
+            "ru": "Светильники"
+          },
+          "image": "https://trendyhome.kz/images/thumbnails/570/570/detailed/409/a0d899f1d64611ea8125c81f66f678b0_c5ff2aacd71f11ea8125c81f66f678b0.jpg"
+        },
+        {
+          "id": "c31-030",
+          "name": {
+            "ru": "Прожекторы"
+          },
+          "image": "https://220volt.kz/assets/images/products/35419/ee0aee2fae8211efb872d45d6428d71f-aa48d13cf26611ef8e5f9c6b0024f471.jpg"
+        },
+        {
+          "id": "c31-031",
+          "name": {
+            "ru": "LED-освещение"
+          },
+          "image": "https://images.satu.kz/116172730_w640_h640_svetilnik-svetodiodnyj-ofisnyj.jpg"
+        }
+      ],
+      "image": "https://kazkabel.kz/wp-content/uploads/kek/2024/05/kabel-silovoj-mednoj-zhiloj.webp"
+    },
+    {
+      "id": "c32",
+      "name": {
+        "ru": "Слаботочные системы и автоматизация",
+        "kk": "Төмен вольтты жүйелер және автоматтандыру"
+      },
+      "items": [
+        {
+          "id": "c32-001",
+          "name": {
+            "ru": "Кабельные системы"
+          }
+        },
+        {
+          "id": "c32-002",
+          "name": {
+            "ru": "Системы видеонаблюдения"
+          }
+        },
+        {
+          "id": "c32-003",
+          "name": {
+            "ru": "Системы контроля доступа"
+          }
+        },
+        {
+          "id": "c32-004",
+          "name": {
+            "ru": "Домофоны"
+          }
+        },
+        {
+          "id": "c32-005",
+          "name": {
+            "ru": "Охранная сигнализация"
+          }
+        },
+        {
+          "id": "c32-006",
+          "name": {
+            "ru": "Пожарная сигнализация"
+          }
+        },
+        {
+          "id": "c32-007",
+          "name": {
+            "ru": "Системы оповещения"
+          }
+        },
+        {
+          "id": "c32-008",
+          "name": {
+            "ru": "Системы диспетчеризации"
+          }
+        },
+        {
+          "id": "c32-009",
+          "name": {
+            "ru": "Системы автоматизации зданий"
+          }
+        },
+        {
+          "id": "c32-010",
+          "name": {
+            "ru": "Датчики"
+          }
+        },
+        {
+          "id": "c32-011",
+          "name": {
+            "ru": "Контроллеры"
+          }
+        },
+        {
+          "id": "c32-012",
+          "name": {
+            "ru": "Серверные шкафы"
+          }
+        },
+        {
+          "id": "c32-013",
+          "name": {
+            "ru": "Телекоммуникационные шкафы"
+          }
+        },
+        {
+          "id": "c32-014",
+          "name": {
+            "ru": "Структурированные кабельные системы"
+          }
+        },
+        {
+          "id": "c32-015",
+          "name": {
+            "ru": "Системы умного здания"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c34",
+      "name": {
+        "ru": "Сантехническое оборудование",
+        "kk": "Сантехникалық жабдық"
+      },
+      "items": [
+        {
+          "id": "c34-001",
+          "name": {
+            "ru": "Унитазы"
+          }
+        },
+        {
+          "id": "c34-002",
+          "name": {
+            "ru": "Раковины"
+          }
+        },
+        {
+          "id": "c34-003",
+          "name": {
+            "ru": "Смесители"
+          }
+        },
+        {
+          "id": "c34-004",
+          "name": {
+            "ru": "Ванны"
+          }
+        },
+        {
+          "id": "c34-005",
+          "name": {
+            "ru": "Душевые кабины"
+          }
+        },
+        {
+          "id": "c34-006",
+          "name": {
+            "ru": "Душевые системы"
+          }
+        },
+        {
+          "id": "c34-007",
+          "name": {
+            "ru": "Инсталляции"
+          }
+        },
+        {
+          "id": "c34-008",
+          "name": {
+            "ru": "Биде"
+          }
+        },
+        {
+          "id": "c34-009",
+          "name": {
+            "ru": "Писсуары"
+          }
+        },
+        {
+          "id": "c34-010",
+          "name": {
+            "ru": "Водонагреватели"
+          }
+        },
+        {
+          "id": "c34-011",
+          "name": {
+            "ru": "Полотенцесушители"
+          }
+        },
+        {
+          "id": "c34-012",
+          "name": {
+            "ru": "Сантехническая арматура"
+          }
+        },
+        {
+          "id": "c34-013",
+          "name": {
+            "ru": "Сантехнические люки"
+          }
+        },
+        {
+          "id": "c34-014",
+          "name": {
+            "ru": "Комплектующие"
+          }
+        },
+        {
+          "id": "c34-015",
+          "name": {
+            "ru": "Санитарно-технические перегородки"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c35",
+      "name": {
+        "ru": "Пожарная безопасность",
+        "kk": "Өрт қауіпсіздігі"
+      },
+      "items": [
+        {
+          "id": "c35-001",
+          "name": {
+            "ru": "Огнезащитные краски"
+          },
+          "image": "https://images.satu.kz/197945229_w1280_h640_197945229.jpg"
+        },
+        {
+          "id": "c35-002",
+          "name": {
+            "ru": "Огнезащитные пропитки"
+          },
+          "image": "https://images.satu.kz/197681782_w1280_h640_197681782.jpg"
+        },
+        {
+          "id": "c35-003",
+          "name": {
+            "ru": "Огнезащитные составы"
+          },
+          "image": "https://tehstrong.ru/upload/iblock/33e/bf7vq0pz1707l3dwo35cz9lckbvxetxg/Palleta_veder_prozrachnyy_fon_1variant_site.png"
+        },
+        {
+          "id": "c35-004",
+          "name": {
+            "ru": "Противопожарные двери"
+          },
+          "image": "https://vorota-karaganda.kz/upload/iblock/07a/dveri-protivopozharnye-dvustvorchatye.jpg"
+        },
+        {
+          "id": "c35-005",
+          "name": {
+            "ru": "Противопожарные клапаны"
+          },
+          "image": "https://gs-ing.ru/wa-data/public/shop/products/59/00/59/images/124/Klop_1_NO_ognezaderjivayushiy_pryamougolniy.jpg.750x0.jpg"
+        },
+        {
+          "id": "c35-006",
+          "name": {
+            "ru": "Огнестойкие кабели"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7hBWkKen8ay2EVghZ4YXYW7SGRjeefC7DJfXsj1nTNcUng7RE3oIKpjI&s=10"
+        },
+        {
+          "id": "c35-007",
+          "name": {
+            "ru": "Огнезащитные плиты"
+          },
+          "image": "https://st19.stpulscen.ru/images/product/556/622/714_original.jpg"
+        },
+        {
+          "id": "c35-008",
+          "name": {
+            "ru": "Противопожарные муфты"
+          },
+          "image": "https://cdn.skfmediahub.skf.com/api/public/094d19aa6ae6096a/png_highpreview_800/094d19aa6ae6096a_png_highpreview_800.png"
+        },
+        {
+          "id": "c35-009",
+          "name": {
+            "ru": "Противопожарные манжеты"
+          },
+          "image": "https://productdata.hilti.com/APQ_HC_f1200/L_00016449.jpg"
+        },
+        {
+          "id": "c35-010",
+          "name": {
+            "ru": "Противопожарные проходки"
+          },
+          "image": "https://spb01.ru/upload/iblock/478/4782f93e3a85f6f29ea5fa926d23bd46.jpeg"
+        },
+        {
+          "id": "c35-011",
+          "name": {
+            "ru": "Системы пожаротушения"
+          }
+        },
+        {
+          "id": "c35-012",
+          "name": {
+            "ru": "Пожарные шкафы"
+          },
+          "image": "https://magazin01.ru/upload/iblock/8d5/c112psnoka0xqimvqcmvejmwugamuv06/metallicheskiy_pozharnyy_shkaf_konstruktsiya_vybor_i_pravila_ustanovki.png"
+        },
+        {
+          "id": "c35-013",
+          "name": {
+            "ru": "Пожарные гидранты"
+          },
+          "image": "https://images.satu.kz/218394739_w640_h320_pozharnyj-gidrant-h-1250.jpg"
+        },
+        {
+          "id": "c35-014",
+          "name": {
+            "ru": "Огнетушители"
+          },
+          "image": "https://images.satu.kz/160754173_w640_h640_160754173.jpg"
+        },
+        {
+          "id": "c35-015",
+          "name": {
+            "ru": "Пожарные рукава"
+          },
+          "image": "https://images.satu.kz/85129477_pozharnye-rukava-v.jpg"
+        },
+        {
+          "id": "c35-016",
+          "name": {
+            "ru": "Пожарная автоматика"
+          },
+          "image": "https://optim.tildacdn.pro/tild6466-3832-4135-a433-653131393331/-/resize/498x/-/format/webp/zyro-image_1.png.webp"
+        }
+      ],
+      "image": "https://images.satu.kz/197945229_w1280_h640_197945229.jpg"
+    },
+    {
+      "id": "c36",
+      "name": {
+        "ru": "Звукоизоляционные и акустические материалы",
+        "kk": "Дыбыс оқшаулағыш және акустикалық материалдар"
+      },
+      "items": [
+        {
+          "id": "c36-001",
+          "name": {
+            "ru": "Акустическая минеральная вата"
+          },
+          "image": "https://srm2.kz/upload/resize_cache/iblock/525/jhubct3qm0vvl4p57bwa3yj7jsqstre9/450_450_140cd750bba9870f18aada2478b24840a/%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D0%BA%D0%B0%D0%BA%D0%BD%D0%B0%D1%83%D1%842.jpg"
+        },
+        {
+          "id": "c36-002",
+          "name": {
+            "ru": "Звукоизоляционные панели"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/stroitelnye-materialy/izolyatsionnye-materialy/18787467/560x504/194402427.jpg"
+        },
+        {
+          "id": "c36-003",
+          "name": {
+            "ru": "Звукоизоляционные мембраны"
+          },
+          "image": "https://images.satu.kz/231575003_w300_h300_membrana-zvukoizolyatsionnaya-soundguard.jpg"
+        },
+        {
+          "id": "c36-004",
+          "name": {
+            "ru": "Акустический поролон"
+          },
+          "image": "https://frankfurt.apollo.olxcdn.com/v1/files/eirdl54lcr3g1-KZ/image"
+        },
+        {
+          "id": "c36-005",
+          "name": {
+            "ru": "Виброизоляционные материалы"
+          },
+          "image": "https://shumoff.biz/shumoffbiz/userfiles/241303233_578754159975137_2295892167014006067_n.webp"
+        },
+        {
+          "id": "c36-006",
+          "name": {
+            "ru": "Звукоизоляционные плиты"
+          },
+          "image": "https://www.miraxstroy.ru/upload/iblock/195/195ffc68a1efd815976af32aecec4364.jpg"
+        },
+        {
+          "id": "c36-007",
+          "name": {
+            "ru": "Звукоизоляционные перегородки"
+          },
+          "image": "https://alpa.pro/wp-content/uploads/2023/03/Ofisnye-mobilnye-zvukoizolyatsionnye-peregorodki.jpg"
+        },
+        {
+          "id": "c36-008",
+          "name": {
+            "ru": "Акустические потолки"
+          },
+          "image": "https://www.ivd.ru/images/cache/2018/1/28/widen_414_q90_578411_e030f44461.jpeg"
+        },
+        {
+          "id": "c36-009",
+          "name": {
+            "ru": "Виброподвесы"
+          },
+          "image": "https://zvukoizolyatsiya.com/image/cache/catalog/vibroizolyatsiya/vibropodvesy/soundguard-vibro-pl-zvukoizolyatsiya-400x350.jpg"
+        },
+        {
+          "id": "c36-010",
+          "name": {
+            "ru": "Акустические герметики"
+          },
+          "image": "https://www.germ.ru/pubstorage/pixs/1539769476-0.jpg"
+        }
+      ],
+      "image": "https://srm2.kz/upload/resize_cache/iblock/525/jhubct3qm0vvl4p57bwa3yj7jsqstre9/450_450_140cd750bba9870f18aada2478b24840a/%D0%B0%D0%BA%D1%83%D1%81%D1%82%D0%B8%D0%BA%D0%B0%D0%BA%D0%BD%D0%B0%D1%83%D1%842.jpg"
+    },
+    {
+      "id": "c37",
+      "name": {
+        "ru": "Потолочные системы",
+        "kk": "Төбе жүйелері"
+      },
+      "items": [
+        {
+          "id": "c37-001",
+          "name": {
+            "ru": "Армстронг"
+          }
+        },
+        {
+          "id": "c37-002",
+          "name": {
+            "ru": "Грильято"
+          }
+        },
+        {
+          "id": "c37-003",
+          "name": {
+            "ru": "Кассетные потолки"
+          }
+        },
+        {
+          "id": "c37-004",
+          "name": {
+            "ru": "Реечные потолки"
+          }
+        },
+        {
+          "id": "c37-005",
+          "name": {
+            "ru": "Гипсокартонные потолки"
+          }
+        },
+        {
+          "id": "c37-006",
+          "name": {
+            "ru": "Натяжные потолки"
+          }
+        },
+        {
+          "id": "c37-007",
+          "name": {
+            "ru": "Акустические потолки"
+          }
+        },
+        {
+          "id": "c37-008",
+          "name": {
+            "ru": "Металлические потолки"
+          }
+        },
+        {
+          "id": "c37-009",
+          "name": {
+            "ru": "Минераловолокнистые плиты"
+          }
+        },
+        {
+          "id": "c37-010",
+          "name": {
+            "ru": "Потолочные профили"
+          }
+        },
+        {
+          "id": "c37-011",
+          "name": {
+            "ru": "Подвесные системы"
+          }
+        },
+        {
+          "id": "c37-012",
+          "name": {
+            "ru": "Комплектующие потолков"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c38",
+      "name": {
+        "ru": "Декоративно-отделочные материалы",
+        "kk": "Сәндік-өңдеу материалдары"
+      },
+      "items": [
+        {
+          "id": "c38-001",
+          "name": {
+            "ru": "Обои"
+          }
+        },
+        {
+          "id": "c38-002",
+          "name": {
+            "ru": "Декоративная штукатурка"
+          }
+        },
+        {
+          "id": "c38-003",
+          "name": {
+            "ru": "Декоративные панели"
+          }
+        },
+        {
+          "id": "c38-004",
+          "name": {
+            "ru": "3D-панели"
+          }
+        },
+        {
+          "id": "c38-005",
+          "name": {
+            "ru": "Стеновые панели ПВХ"
+          }
+        },
+        {
+          "id": "c38-006",
+          "name": {
+            "ru": "МДФ-панели"
+          }
+        },
+        {
+          "id": "c38-007",
+          "name": {
+            "ru": "Деревянные панели"
+          }
+        },
+        {
+          "id": "c38-008",
+          "name": {
+            "ru": "Гипсовая лепнина"
+          }
+        },
+        {
+          "id": "c38-009",
+          "name": {
+            "ru": "Молдинги"
+          }
+        },
+        {
+          "id": "c38-010",
+          "name": {
+            "ru": "Карнизы"
+          }
+        },
+        {
+          "id": "c38-011",
+          "name": {
+            "ru": "Декоративные элементы"
+          }
+        },
+        {
+          "id": "c38-012",
+          "name": {
+            "ru": "Интерьерный камень"
+          }
+        },
+        {
+          "id": "c38-013",
+          "name": {
+            "ru": "Декоративный бетон"
+          }
+        },
+        {
+          "id": "c38-014",
+          "name": {
+            "ru": "Микроцемент"
+          }
+        },
+        {
+          "id": "c38-015",
+          "name": {
+            "ru": "Венецианская штукатурка"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c39",
+      "name": {
+        "ru": "Ландшафт и благоустройство",
+        "kk": "Ландшафт және абаттандыру"
+      },
+      "items": [
+        {
+          "id": "c39-001",
+          "name": {
+            "ru": "Тротуарная плитка"
+          },
+          "image": "https://st13.stpulscen.ru/images/product/396/214/908_medium3.jpg"
+        },
+        {
+          "id": "c39-002",
+          "name": {
+            "ru": "Бордюры"
+          },
+          "image": "https://images.satu.kz/160061365_w640_h640_bordyur-dorozhnyj-1000x300x150.jpg"
+        },
+        {
+          "id": "c39-003",
+          "name": {
+            "ru": "Брусчатка"
+          },
+          "image": "https://st13.stpulscen.ru/images/product/396/214/908_original.jpg"
+        },
+        {
+          "id": "c39-004",
+          "name": {
+            "ru": "Газонные решётки"
+          },
+          "image": "https://images.satu.kz/43862906_w640_h640_reshetka-gazonnaya.jpg"
+        },
+        {
+          "id": "c39-005",
+          "name": {
+            "ru": "Декоративный щебень"
+          },
+          "image": "https://rubeleco.by/wp-content/uploads/2023/09/m13vpl12pvzy6gefv9mmifuitgqgeakz.webp"
+        },
+        {
+          "id": "c39-006",
+          "name": {
+            "ru": "Мульча"
+          },
+          "image": "https://images.satu.kz/180507753_w1280_h640_180507753.jpg"
+        },
+        {
+          "id": "c39-007",
+          "name": {
+            "ru": "Геотекстиль"
+          },
+          "image": "https://st13.stpulscen.ru/images/product/396/827/303_original.jpg"
+        },
+        {
+          "id": "c39-008",
+          "name": {
+            "ru": "Газонная трава"
+          },
+          "image": "https://www.ivd.ru/images/cache/2020/8/10/fit_960_530_false_crop_1280_847_0_0_q90_1429111_5d4778a7f369c0c9e434df987.jpeg"
+        },
+        {
+          "id": "c39-009",
+          "name": {
+            "ru": "Искусственная трава"
+          },
+          "image": "https://poliholl.ru/upload/iblock/520/Iskusstvennaya_trava_Oryzon_Grass_EDGE_Precoat_7275_verde_4m_2.jpg"
+        },
+        {
+          "id": "c39-010",
+          "name": {
+            "ru": "Дренажные системы"
+          },
+          "image": "https://images.satu.kz/150492234_w640_h640_uslugi-po-ustrojstvu.jpg"
+        },
+        {
+          "id": "c39-011",
+          "name": {
+            "ru": "Водоотводные лотки"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfLow8hzev9Rvuj8zKdjI2DuJkvol6XuWkwzGl9FyFgM6H8_Z_oeNKRqa3&s=10"
+        },
+        {
+          "id": "c39-012",
+          "name": {
+            "ru": "Дождеприёмники"
+          },
+          "image": "https://www.tpres.ru/upload/iblock/c3a/c3a2cec3ad1c2203c0c24876c441ccd6.jpg"
+        },
+        {
+          "id": "c39-013",
+          "name": {
+            "ru": "Малые архитектурные формы"
+          }
+        },
+        {
+          "id": "c39-014",
+          "name": {
+            "ru": "Скамейки"
+          }
+        },
+        {
+          "id": "c39-015",
+          "name": {
+            "ru": "Урны"
+          }
+        },
+        {
+          "id": "c39-016",
+          "name": {
+            "ru": "Ограждения"
+          }
+        },
+        {
+          "id": "c39-017",
+          "name": {
+            "ru": "Перголы"
+          }
+        },
+        {
+          "id": "c39-018",
+          "name": {
+            "ru": "Декоративные заборы"
+          }
+        },
+        {
+          "id": "c39-019",
+          "name": {
+            "ru": "Материалы для спортивных площадок"
+          }
+        }
+      ],
+      "image": "https://st13.stpulscen.ru/images/product/396/214/908_medium3.jpg"
+    },
+    {
+      "id": "c40",
+      "name": {
+        "ru": "Заборы и ограждения",
+        "kk": "Қоршаулар"
+      },
+      "items": [
+        {
+          "id": "c40-001",
+          "name": {
+            "ru": "Сетка рабица"
+          }
+        },
+        {
+          "id": "c40-002",
+          "name": {
+            "ru": "Сварная сетка"
+          }
+        },
+        {
+          "id": "c40-003",
+          "name": {
+            "ru": "3D-сетка"
+          }
+        },
+        {
+          "id": "c40-004",
+          "name": {
+            "ru": "Профнастил для заборов"
+          }
+        },
+        {
+          "id": "c40-005",
+          "name": {
+            "ru": "Металлический штакетник"
+          }
+        },
+        {
+          "id": "c40-006",
+          "name": {
+            "ru": "Секционные ограждения"
+          }
+        },
+        {
+          "id": "c40-007",
+          "name": {
+            "ru": "Бетонные ограждения"
+          }
+        },
+        {
+          "id": "c40-008",
+          "name": {
+            "ru": "Железобетонные панели"
+          }
+        },
+        {
+          "id": "c40-009",
+          "name": {
+            "ru": "Габионы"
+          }
+        },
+        {
+          "id": "c40-010",
+          "name": {
+            "ru": "Столбы"
+          }
+        },
+        {
+          "id": "c40-011",
+          "name": {
+            "ru": "Калитки"
+          }
+        },
+        {
+          "id": "c40-012",
+          "name": {
+            "ru": "Ворота"
+          },
+          "image": "https://blog.olx.kz/wp-content/uploads/2023/06/5_1422.jpg.webp"
+        },
+        {
+          "id": "c40-013",
+          "name": {
+            "ru": "Комплектующие ограждений"
+          }
+        }
+      ],
+      "image": "https://blog.olx.kz/wp-content/uploads/2023/06/5_1422.jpg.webp"
+    },
+    {
+      "id": "c41",
+      "name": {
+        "ru": "Тепличные и сельскохозяйственные строительные материалы",
+        "kk": "Жылыжай және ауыл шаруашылығы құрылыс материалдары"
+      },
+      "items": [
+        {
+          "id": "c41-001",
+          "name": {
+            "ru": "Тепличный поликарбонат"
+          },
+          "image": "https://st9.stpulscen.ru/images/product/527/173/481_original.jpg"
+        },
+        {
+          "id": "c41-002",
+          "name": {
+            "ru": "Тепличные плёнки"
+          },
+          "image": "https://planetaplast.com/wp-content/uploads/2020/06/uv_gallery_1-1-e1612445161324.jpg"
+        },
+        {
+          "id": "c41-003",
+          "name": {
+            "ru": "Металлические каркасы"
+          },
+          "image": "https://cdn.vmasshtabe.ru/uploads/2020/09/1774169-vms-untitled.13.jpg"
+        },
+        {
+          "id": "c41-004",
+          "name": {
+            "ru": "Оцинкованные профили"
+          },
+          "image": "https://injstroys.ru/upload/medialibrary/33a/1t3ussbm2tf7dr9a73cje3khm9ksiw0c.jpg"
+        },
+        {
+          "id": "c41-005",
+          "name": {
+            "ru": "Системы полива"
+          },
+          "image": "https://avtodorremont.by/files/news/2021/sistema-avtopoliva..jpg"
+        },
+        {
+          "id": "c41-006",
+          "name": {
+            "ru": "Дренажные материалы"
+          }
+        },
+        {
+          "id": "c41-007",
+          "name": {
+            "ru": "Вентиляционные системы"
+          },
+          "image": "https://ceds.ru/upload/iblock/6c8/8tt6qgwn4jdt33xknc8hdi87svnjvt7p.jpg"
+        },
+        {
+          "id": "c41-008",
+          "name": {
+            "ru": "Теплоизоляционные материалы"
+          }
+        },
+        {
+          "id": "c41-009",
+          "name": {
+            "ru": "Системы отопления теплиц"
+          },
+          "image": "https://www.otrabotka.ru/images/biblioteka/otoplenie_teplic/1.jpg"
+        }
+      ],
+      "image": "https://st9.stpulscen.ru/images/product/527/173/481_original.jpg"
+    },
+    {
+      "id": "c42",
+      "name": {
+        "ru": "Сэндвич-панели и модульные конструкции",
+        "kk": "Сэндвич-панельдер және модульдік конструкциялар"
+      },
+      "items": [
+        {
+          "id": "c42-001",
+          "name": {
+            "ru": "Стеновые сэндвич-панели"
+          },
+          "image": "https://images.satu.kz/212956006_w1280_h640_212956006.jpg"
+        },
+        {
+          "id": "c42-002",
+          "name": {
+            "ru": "Кровельные сэндвич-панели"
+          },
+          "image": "https://tm-optiline.ru/upload/iblock/f9b/f9b03fa25c383d81a4c731444a8605a2.png"
+        },
+        {
+          "id": "c42-003",
+          "name": {
+            "ru": "Холодильные панели"
+          },
+          "image": "https://crystall-t.ru/upload/landing/03e/800%D1%85534.png"
+        },
+        {
+          "id": "c42-004",
+          "name": {
+            "ru": "PIR-сэндвич-панели"
+          },
+          "image": "https://profholod-kazakhstan.kz/upload/images/zamki-sp/zamok_1.jpg"
+        },
+        {
+          "id": "c42-005",
+          "name": {
+            "ru": "Минераловатные сэндвич-панели"
+          },
+          "image": "https://st5.stpulscen.ru/images/product/538/543/619_original.png"
+        },
+        {
+          "id": "c42-006",
+          "name": {
+            "ru": "Пенополистирольные сэндвич-панели"
+          },
+          "image": "https://st34.stpulscen.ru/images/product/465/479/784_original.jpeg"
+        },
+        {
+          "id": "c42-007",
+          "name": {
+            "ru": "Модульные здания"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTckNhpyLJVzs_WlnuJ-tYiiLl3_KkvxE2VERL-uENyXzH2_ecikfphWTf0&s=10"
+        },
+        {
+          "id": "c42-008",
+          "name": {
+            "ru": "Бытовки"
+          },
+          "image": "https://st9.stpulscen.ru/images/product/526/622/715_original.jpg"
+        },
+        {
+          "id": "c42-009",
+          "name": {
+            "ru": "Блок-контейнеры"
+          },
+          "image": "https://st5.stpulscen.ru/images/product/539/429/934_original.png"
+        },
+        {
+          "id": "c42-010",
+          "name": {
+            "ru": "Холодильные камеры"
+          },
+          "image": "https://www.polair.com/upload/iblock/a9c/3vr625gywzny1jym8fibmrpcuupj32cz.png"
+        },
+        {
+          "id": "c42-011",
+          "name": {
+            "ru": "Комплектующие для сэндвич-панелей"
+          }
+        }
+      ],
+      "image": "https://images.satu.kz/212956006_w1280_h640_212956006.jpg"
+    },
+    {
+      "id": "c43",
+      "name": {
+        "ru": "Строительные плёнки и мембраны",
+        "kk": "Құрылыс үлдірлері және мембраналар"
+      },
+      "items": [
+        {
+          "id": "c43-001",
+          "name": {
+            "ru": "Полиэтиленовая плёнка"
+          },
+          "image": "https://intellpack.kz/uploads/products/upakovochnaya-plenka__polietilenovaya-plyenka/0-roll.webp"
+        },
+        {
+          "id": "c43-002",
+          "name": {
+            "ru": "Армированная плёнка"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-j/c1000/6089522551.jpg"
+        },
+        {
+          "id": "c43-003",
+          "name": {
+            "ru": "Пароизоляция"
+          },
+          "image": "https://images.satu.kz/192184449_w640_h2048_screenshot_1.jpg?fresh=1&PIMAGE_ID=192184449"
+        },
+        {
+          "id": "c43-004",
+          "name": {
+            "ru": "Гидроизоляционная плёнка"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-g/c1000/6092308948.jpg"
+        },
+        {
+          "id": "c43-005",
+          "name": {
+            "ru": "Ветрозащитные мембраны"
+          },
+          "image": "https://st33.stpulscen.ru/images/product/597/217/899_original.jpg"
+        },
+        {
+          "id": "c43-006",
+          "name": {
+            "ru": "Диффузионные мембраны"
+          },
+          "image": "https://protect-dom.ru/upload/iblock/311/31145b6ebcf6e8224ae6f7758f905764.jpg"
+        },
+        {
+          "id": "c43-007",
+          "name": {
+            "ru": "Супердиффузионные мембраны"
+          },
+          "image": "https://images.satu.kz/89586702_w1280_h640_89586702.jpg"
+        },
+        {
+          "id": "c43-008",
+          "name": {
+            "ru": "Антиконденсатные мембраны"
+          },
+          "image": "https://avatars.mds.yandex.net/get-mpic/20073677/2a0000019f4921252e6d4630473bba2df835/orig"
+        },
+        {
+          "id": "c43-009",
+          "name": {
+            "ru": "Защитные укрывные материалы"
+          },
+          "image": "https://domingo.su/upload/img2picture/images/main/BIG/000-533-451.jpg.webp"
+        },
+        {
+          "id": "c43-010",
+          "name": {
+            "ru": "Технические плёнки"
+          },
+          "image": "https://st33.stpulscen.ru/images/product/597/202/132_original.jpg"
+        }
+      ],
+      "image": "https://intellpack.kz/uploads/products/upakovochnaya-plenka__polietilenovaya-plyenka/0-roll.webp"
+    },
+    {
+      "id": "c44",
+      "name": {
+        "ru": "Лестничные системы и ограждения",
+        "kk": "Баспалдақ жүйелері және қоршаулар"
+      },
+      "items": [
+        {
+          "id": "c44-001",
+          "name": {
+            "ru": "Металлические лестницы"
+          }
+        },
+        {
+          "id": "c44-002",
+          "name": {
+            "ru": "Бетонные лестницы"
+          }
+        },
+        {
+          "id": "c44-003",
+          "name": {
+            "ru": "Деревянные лестницы"
+          }
+        },
+        {
+          "id": "c44-004",
+          "name": {
+            "ru": "Алюминиевые лестницы"
+          }
+        },
+        {
+          "id": "c44-005",
+          "name": {
+            "ru": "Лестничные ступени"
+          }
+        },
+        {
+          "id": "c44-006",
+          "name": {
+            "ru": "Перила"
+          }
+        },
+        {
+          "id": "c44-007",
+          "name": {
+            "ru": "Поручни"
+          }
+        },
+        {
+          "id": "c44-008",
+          "name": {
+            "ru": "Балясины"
+          }
+        },
+        {
+          "id": "c44-009",
+          "name": {
+            "ru": "Ограждения балконов"
+          }
+        },
+        {
+          "id": "c44-010",
+          "name": {
+            "ru": "Промышленные лестницы"
+          }
+        },
+        {
+          "id": "c44-011",
+          "name": {
+            "ru": "Технические площадки"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjHqCg68BBxItUUkPuhqVwxtWTfr9V4TAtdlYDhdf1vSxO0OWXzueFcf__&s=10"
+        }
+      ],
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjHqCg68BBxItUUkPuhqVwxtWTfr9V4TAtdlYDhdf1vSxO0OWXzueFcf__&s=10"
+    },
+    {
+      "id": "c45",
+      "name": {
+        "ru": "Материалы для фундаментов и подземного строительства",
+        "kk": "Іргетас және жерасты құрылысына арналған материалдар"
+      },
+      "items": [
+        {
+          "id": "c45-001",
+          "name": {
+            "ru": "Фундаментные блоки"
+          }
+        },
+        {
+          "id": "c45-002",
+          "name": {
+            "ru": "Фундаментные плиты"
+          }
+        },
+        {
+          "id": "c45-003",
+          "name": {
+            "ru": "Бетон для фундаментов"
+          }
+        },
+        {
+          "id": "c45-004",
+          "name": {
+            "ru": "Арматура"
+          }
+        },
+        {
+          "id": "c45-005",
+          "name": {
+            "ru": "Гидроизоляция фундаментов"
+          }
+        },
+        {
+          "id": "c45-006",
+          "name": {
+            "ru": "Дренажные трубы"
+          }
+        },
+        {
+          "id": "c45-007",
+          "name": {
+            "ru": "Дренажные мембраны"
+          }
+        },
+        {
+          "id": "c45-008",
+          "name": {
+            "ru": "Геотекстиль"
+          }
+        },
+        {
+          "id": "c45-009",
+          "name": {
+            "ru": "Сваи"
+          }
+        },
+        {
+          "id": "c45-010",
+          "name": {
+            "ru": "Винтовые сваи"
+          }
+        },
+        {
+          "id": "c45-011",
+          "name": {
+            "ru": "Буронабивные сваи"
+          }
+        },
+        {
+          "id": "c45-012",
+          "name": {
+            "ru": "Шпунт Ларсена"
+          }
+        },
+        {
+          "id": "c45-013",
+          "name": {
+            "ru": "Распорные системы"
+          }
+        },
+        {
+          "id": "c45-014",
+          "name": {
+            "ru": "Анкерные системы"
+          }
+        },
+        {
+          "id": "c45-015",
+          "name": {
+            "ru": "Гидрошпонки"
+          }
+        },
+        {
+          "id": "c45-016",
+          "name": {
+            "ru": "Инъекционные материалы"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c46",
+      "name": {
+        "ru": "Материалы для мостового и тоннельного строительства",
+        "kk": "Көпір және туннель құрылысына арналған материалдар"
+      },
+      "items": [
+        {
+          "id": "c46-001",
+          "name": {
+            "ru": "Мостовые балки"
+          }
+        },
+        {
+          "id": "c46-002",
+          "name": {
+            "ru": "Мостовые плиты"
+          }
+        },
+        {
+          "id": "c46-003",
+          "name": {
+            "ru": "Деформационные швы"
+          }
+        },
+        {
+          "id": "c46-004",
+          "name": {
+            "ru": "Опорные части мостов"
+          }
+        },
+        {
+          "id": "c46-005",
+          "name": {
+            "ru": "Гидроизоляция мостов"
+          }
+        },
+        {
+          "id": "c46-006",
+          "name": {
+            "ru": "Тоннельные тюбинги"
+          }
+        },
+        {
+          "id": "c46-007",
+          "name": {
+            "ru": "Анкерные системы"
+          }
+        },
+        {
+          "id": "c46-008",
+          "name": {
+            "ru": "Торкрет-смеси"
+          }
+        },
+        {
+          "id": "c46-009",
+          "name": {
+            "ru": "Инъекционные составы"
+          }
+        },
+        {
+          "id": "c46-010",
+          "name": {
+            "ru": "Геосинтетические материалы"
+          }
+        },
+        {
+          "id": "c46-011",
+          "name": {
+            "ru": "Специальные бетонные смеси"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c47",
+      "name": {
+        "ru": "Специальные промышленные материалы",
+        "kk": "Арнайы өнеркәсіптік материалдар"
+      },
+      "items": [
+        {
+          "id": "c47-001",
+          "name": {
+            "ru": "Огнеупорный кирпич"
+          }
+        },
+        {
+          "id": "c47-002",
+          "name": {
+            "ru": "Огнеупорные смеси"
+          }
+        },
+        {
+          "id": "c47-003",
+          "name": {
+            "ru": "Огнеупорные бетоны"
+          }
+        },
+        {
+          "id": "c47-004",
+          "name": {
+            "ru": "Кислотоупорный кирпич"
+          }
+        },
+        {
+          "id": "c47-005",
+          "name": {
+            "ru": "Кислотоупорные покрытия"
+          }
+        },
+        {
+          "id": "c47-006",
+          "name": {
+            "ru": "Химически стойкие покрытия"
+          }
+        },
+        {
+          "id": "c47-007",
+          "name": {
+            "ru": "Антистатические покрытия"
+          }
+        },
+        {
+          "id": "c47-008",
+          "name": {
+            "ru": "Промышленные полы"
+          }
+        },
+        {
+          "id": "c47-009",
+          "name": {
+            "ru": "Футеровочные материалы"
+          }
+        },
+        {
+          "id": "c47-010",
+          "name": {
+            "ru": "Термостойкие материалы"
+          }
+        },
+        {
+          "id": "c47-011",
+          "name": {
+            "ru": "Коррозионностойкие материалы"
+          }
+        },
+        {
+          "id": "c47-012",
+          "name": {
+            "ru": "Специальные изоляционные материалы"
+          },
+          "image": "https://stalkomplex.kz/images/products/Rulon%20foto%202__izolacmaterialy_jpeg.webp"
+        }
+      ],
+      "image": "https://stalkomplex.kz/images/products/Rulon%20foto%202__izolacmaterialy_jpeg.webp"
+    },
+    {
+      "id": "c48",
+      "name": {
+        "ru": "Расходные строительные материалы",
+        "kk": "Шығын құрылыс материалдары"
+      },
+      "items": [
+        {
+          "id": "c48-001",
+          "name": {
+            "ru": "Малярная лента"
+          },
+          "image": "https://neostrim.kz/upload/iblock/562/jeo3le2r4efa3oibam3jzijwnh04l9b8.jpg"
+        },
+        {
+          "id": "c48-002",
+          "name": {
+            "ru": "Строительный скотч"
+          },
+          "image": "https://www.polimer76.ru/upload/medialibrary/c10/17%20%D1%87%D1%82%D0%BE%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B5%20%D1%81%D0%BA%D0%BE%D1%82%D1%87%20(12).jpg"
+        },
+        {
+          "id": "c48-003",
+          "name": {
+            "ru": "Абразивы"
+          },
+          "image": "https://kreptech.ru/ssl/u/pic/30/406c8e637e11ed92b6aecac8d64965/-/%D0%B0%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B2%D1%8B%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0.jpg"
+        },
+        {
+          "id": "c48-004",
+          "name": {
+            "ru": "Шлифовальные круги"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-3/c1000/6044453379.jpg"
+        },
+        {
+          "id": "c48-005",
+          "name": {
+            "ru": "Отрезные круги"
+          },
+          "image": "https://likant.com.ua/assets/cache_image/files/images/41406/4/krugi-likant_750x500_990.png"
+        },
+        {
+          "id": "c48-006",
+          "name": {
+            "ru": "Диски"
+          },
+          "image": "https://kzmc.kz/media/uploads/images/pilnye_diski.jpg"
+        },
+        {
+          "id": "c48-007",
+          "name": {
+            "ru": "Сверла"
+          },
+          "image": "https://freza.ru/wa-data/public/photos/18/01/118/118.970.png"
+        },
+        {
+          "id": "c48-008",
+          "name": {
+            "ru": "Буры"
+          },
+          "image": "https://images.satu.kz/42652831_w1280_h640_42652831.jpg"
+        },
+        {
+          "id": "c48-009",
+          "name": {
+            "ru": "Коронки"
+          },
+          "image": "https://images.prom.md/14829917_w400_h400_almaznaya-koronka-po.jpg"
+        },
+        {
+          "id": "c48-010",
+          "name": {
+            "ru": "Пильные полотна"
+          },
+          "image": "https://tssp.kz/uploads/7876/images/WDvG3hYQ.jpg"
+        },
+        {
+          "id": "c48-011",
+          "name": {
+            "ru": "Монтажные клинья"
+          },
+          "image": "https://cdn.lemanapro.ru/lmru/image/upload/c_pad/q_auto/f_auto/w_1000/h_1000/v1737646761/lmcode/E6odJfvMQUmY2JTfRg5P2w/91680655.jpg"
+        },
+        {
+          "id": "c48-012",
+          "name": {
+            "ru": "Распорки"
+          },
+          "image": "https://rotorica.kz/image/cache/catalog/urko/urko_431-500x500.jpg"
+        },
+        {
+          "id": "c48-013",
+          "name": {
+            "ru": "Пластиковые крестики"
+          },
+          "image": "https://tssp.kz/_ipx/f_webp&s_400x400/https://storage.tssp.kz/uploads/7875/images/DlRrof8Z.jpg"
+        },
+        {
+          "id": "c48-014",
+          "name": {
+            "ru": "Защитные плёнки"
+          },
+          "image": "https://images.satu.kz/222870332_w1280_h640_222870332.jpg"
+        },
+        {
+          "id": "c48-015",
+          "name": {
+            "ru": "Мешки строительные"
+          },
+          "image": "https://fund2.kz/wp-content/uploads/2022/06/photo1656476176.jpeg"
+        },
+        {
+          "id": "c48-016",
+          "name": {
+            "ru": "Укрывные материалы"
+          },
+          "image": "https://st14.stpulscen.ru/images/product/619/636/153_original.jpg"
+        },
+        {
+          "id": "c48-017",
+          "name": {
+            "ru": "Расходники для монтажных работ"
+          }
+        }
+      ],
+      "image": "https://neostrim.kz/upload/iblock/562/jeo3le2r4efa3oibam3jzijwnh04l9b8.jpg"
+    },
+    {
+      "id": "c49",
+      "name": {
+        "ru": "Строительный инструмент и оборудование",
+        "kk": "Құрылыс құралдары және жабдықтары"
+      },
+      "items": [
+        {
+          "id": "c49-001",
+          "name": {
+            "ru": "Ручной инструмент"
+          },
+          "image": "https://www.expertcen.ru/uploads/article/rating/2015/11/333/900_2da821cc.webp"
+        },
+        {
+          "id": "c49-002",
+          "name": {
+            "ru": "Электроинструмент"
+          },
+          "image": "https://tehnoaltyn.kz/wp-content/uploads/2023/08/%D1%81%D0%BA%D1%83%D0%BF%D0%BA%D0%B0-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2.jpg"
+        },
+        {
+          "id": "c49-003",
+          "name": {
+            "ru": "Аккумуляторный инструмент"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdHhJ6sCQYhRtyjZwoKN4x4gmOrMM7EU9bpIub49nVRq0lVvic2Uekq3ih&s=10"
+        },
+        {
+          "id": "c49-004",
+          "name": {
+            "ru": "Бензоинструмент"
+          },
+          "image": "https://vsedlyastroiki.ru/pictures/images/1(209).jpg"
+        },
+        {
+          "id": "c49-005",
+          "name": {
+            "ru": "Измерительный инструмент"
+          }
+        },
+        {
+          "id": "c49-006",
+          "name": {
+            "ru": "Лазерные уровни"
+          },
+          "image": "https://mastbro.kz/uploads/products/281/large/0bf51d06487849cb.webp"
+        },
+        {
+          "id": "c49-007",
+          "name": {
+            "ru": "Строительные нивелиры"
+          },
+          "image": "https://www.lacrossetechnology.ru/images/product/58661.jpg"
+        },
+        {
+          "id": "c49-008",
+          "name": {
+            "ru": "Бетономешалки"
+          },
+          "image": "https://p-i-t.kz/uploads/store/product/e40b5492513712fcae1503bf23e6cddb.jpg"
+        },
+        {
+          "id": "c49-009",
+          "name": {
+            "ru": "Вибраторы для бетона"
+          },
+          "image": "https://images.satu.kz/103601852_w1280_h640_vibrator-glubinnyj-dlya.jpg"
+        },
+        {
+          "id": "c49-010",
+          "name": {
+            "ru": "Виброплиты"
+          },
+          "image": "https://voltmag.shop/wp-content/uploads/2026/07/Huter-VP-35W-1.jpg"
+        },
+        {
+          "id": "c49-011",
+          "name": {
+            "ru": "Вибротрамбовки"
+          },
+          "image": "https://atlas-co.ru/files/catalog/product/9af67a74c6f5789dd82f3b946ef508e1e7d5063c.jpg"
+        },
+        {
+          "id": "c49-012",
+          "name": {
+            "ru": "Штукатурные станции"
+          },
+          "image": "https://stroiprom.com/wp-content/uploads/2023/02/1675767953061.jpeg"
+        },
+        {
+          "id": "c49-013",
+          "name": {
+            "ru": "Растворонасосы"
+          },
+          "image": "https://evroteh.info/wp-content/uploads/2020/07/grand5.jpg"
+        },
+        {
+          "id": "c49-014",
+          "name": {
+            "ru": "Компрессоры"
+          },
+          "image": "https://media.alteco.kz/media/2969aca1-b67e-4c3f-b0be-d1ebee87d2e3/1/w800.webp"
+        },
+        {
+          "id": "c49-015",
+          "name": {
+            "ru": "Сварочное оборудование"
+          },
+          "image": "https://cdn.insales-shop.ru/images/products/1/1747/121300691/%D1%81%D0%B0%D0%B8250%D0%BA.png"
+        },
+        {
+          "id": "c49-016",
+          "name": {
+            "ru": "Генераторы"
+          },
+          "image": "https://krin.kz/_next/image?url=%2Fapi%2Fmedia%2Fproduct-a48fe9e0-04f6-4431-a4fc-240d90425a81-31d99be02b424a9d984012f303d82e10.webp&w=3840&q=75"
+        },
+        {
+          "id": "c49-017",
+          "name": {
+            "ru": "Насосное оборудование"
+          },
+          "image": "https://optim.tildacdn.com/tild3233-3066-4561-b139-373331633566/-/format/webp/nasosnnn.jpg.webp"
+        },
+        {
+          "id": "c49-018",
+          "name": {
+            "ru": "Резчики бетона"
+          },
+          "image": "https://gzcttool.ru/wa-data/public/shop/products/10/06/610/images/711/711.970.JPG"
+        },
+        {
+          "id": "c49-019",
+          "name": {
+            "ru": "Алмазное оборудование"
+          },
+          "image": "https://alteco-ltd.ru/files/products/20-132-pik_1.540x540.jpg"
+        },
+        {
+          "id": "c49-020",
+          "name": {
+            "ru": "Строительные подъёмники"
+          },
+          "image": "https://st41.stpulscen.ru/images/product/361/343/411_original.jpeg"
+        }
+      ],
+      "image": "https://www.expertcen.ru/uploads/article/rating/2015/11/333/900_2da821cc.webp"
+    },
+    {
+      "id": "c50",
+      "name": {
+        "ru": "Средства индивидуальной защиты (СИЗ) и охрана труда",
+        "kk": "Жеке қорғаныс құралдары (ЖҚҚ) және еңбек қорғау"
+      },
+      "items": [
+        {
+          "id": "c50-001",
+          "name": {
+            "ru": "Каски"
+          },
+          "image": "https://mocciz.ru/upload/iblock/c5e/z3cj09qhfz494n36gb6pc26bxspn8eww/k700.jpg"
+        },
+        {
+          "id": "c50-002",
+          "name": {
+            "ru": "Защитные очки"
+          },
+          "image": "https://static.tildacdn.com/tild3134-3139-4763-b361-663533646232/nmcr_downloaded_imag.png"
+        },
+        {
+          "id": "c50-003",
+          "name": {
+            "ru": "Респираторы"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ77A0jbdh8JYo3j-9eNiUEunyiOH-ivpSxsOztqw11wjPtIFduz8Dhl9c&s=10"
+        },
+        {
+          "id": "c50-004",
+          "name": {
+            "ru": "Противогазы"
+          },
+          "image": "https://images.satu.kz/218127103_w1280_h640_218127103.jpg"
+        },
+        {
+          "id": "c50-005",
+          "name": {
+            "ru": "Рабочие перчатки"
+          },
+          "image": "https://images.satu.kz/183267470_w1280_h640_183267470.jpg"
+        },
+        {
+          "id": "c50-006",
+          "name": {
+            "ru": "Спецодежда"
+          },
+          "image": "https://gstools.kz/wp-content/uploads/2025/04/%D0%BA%D0%BE%D1%81%D1%82%D1%8E%D0%BC-%D0%B2%D0%BE%D1%80%D0%BA%D0%B5%D1%80-2.webp"
+        },
+        {
+          "id": "c50-007",
+          "name": {
+            "ru": "Спецобувь"
+          },
+          "image": "https://www.avangard-sp.kz/upload/iblock/bfa/d7rl6loq9vjw6is2yhfjr3wstjskcd3e.jpg"
+        },
+        {
+          "id": "c50-008",
+          "name": {
+            "ru": "Страховочные пояса"
+          },
+          "image": "https://optim.tildacdn.pro/tild3131-6337-4935-b064-323832643037/-/contain/744x930/center/center/-/format/webp/136279247_uderzhivay.jpg.webp"
+        },
+        {
+          "id": "c50-009",
+          "name": {
+            "ru": "Страховочные системы"
+          },
+          "image": "https://images.satu.kz/244040326_w300_h300_strahovochnaya-sistema-strop.jpg"
+        },
+        {
+          "id": "c50-010",
+          "name": {
+            "ru": "Защитные ограждения"
+          },
+          "image": "https://www.snk-group.ru/media/zoo/images/SpecPPKS_promogragdenie_2_f267e2d52c801c69e7c2dc276bb4f4bf.jpg"
+        },
+        {
+          "id": "c50-011",
+          "name": {
+            "ru": "Сигнальные жилеты"
+          },
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiJQphmXvzjXkMyAgnTvPbGcDSAq7XRoUwAwy-Wzs5EBQuU_D-DFJBddUa&s=10"
+        },
+        {
+          "id": "c50-012",
+          "name": {
+            "ru": "Защитные экраны"
+          },
+          "image": "https://gortestsibir.ru/wp-content/uploads/2020/02/Zachitnie-schitki-267x300.jpg"
+        }
+      ],
+      "image": "https://mocciz.ru/upload/iblock/c5e/z3cj09qhfz494n36gb6pc26bxspn8eww/k700.jpg"
+    },
+    {
+      "id": "c51",
+      "name": {
+        "ru": "Упаковка, хранение и транспортировка материалов",
+        "kk": "Қаптама, сақтау және тасымалдау материалдары"
+      },
+      "items": [
+        {
+          "id": "c51-001",
+          "name": {
+            "ru": "Строительные поддоны"
+          },
+          "image": "https://st5.stpulscen.ru/images/product/539/443/555_original.png"
+        },
+        {
+          "id": "c51-002",
+          "name": {
+            "ru": "Биг-бэги"
+          },
+          "image": "https://resources.cdn-kaspi.kz/img/m/p/h15/h60/84579886497822.jpg?format=gallery-large"
+        },
+        {
+          "id": "c51-003",
+          "name": {
+            "ru": "Мешки цементные"
+          },
+          "image": "https://images.satu.kz/226522175_226522175.jpg?PIMAGE_ID=226522175"
+        },
+        {
+          "id": "c51-004",
+          "name": {
+            "ru": "Стрейч-плёнка"
+          },
+          "image": "https://images.satu.kz/7168433_w1280_h640_7168433.jpg"
+        },
+        {
+          "id": "c51-005",
+          "name": {
+            "ru": "Упаковочная лента"
+          },
+          "image": "https://nekar.kz/storage/2023/12/01/f09696c07cd547d124b1e024e33b455b8249d4c6.jpeg"
+        },
+        {
+          "id": "c51-006",
+          "name": {
+            "ru": "Защитные уголки"
+          },
+          "image": "https://tcbumaga.ru/components/com_jshopping/files/img_products/full___artonnyy_ugolok_1_1200.jpg"
+        },
+        {
+          "id": "c51-007",
+          "name": {
+            "ru": "Транспортировочные прокладки"
+          },
+          "image": "https://ir.ozone.ru/s3/multimedia-1-1/c1000/7065700237.jpg"
+        },
+        {
+          "id": "c51-008",
+          "name": {
+            "ru": "Контейнеры"
+          },
+          "image": "https://block-box.ru/upload/medialibrary/398/39872d9d025b0a904376bede1ab9d348.png.webp"
+        },
+        {
+          "id": "c51-009",
+          "name": {
+            "ru": "Ёмкости для хранения"
+          },
+          "image": "https://cdn.vseinstrumenti.ru/images/goods/stroitelnoe-oborudovanie-i-tehnika/oborudovanie-dlya-betonnyh-rabot/9465128/560x504/146671778.jpg"
+        },
+        {
+          "id": "c51-010",
+          "name": {
+            "ru": "Тара для сыпучих материалов"
+          },
+          "image": "https://st12.stpulscen.ru/images/product/603/898/220_original.jpg"
+        }
+      ],
+      "image": "https://st5.stpulscen.ru/images/product/539/443/555_original.png"
+    }
+  ]
+}

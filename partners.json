@@ -1,0 +1,37 @@
+{
+ "_comment": "Логотипы партнёров: {\"name\":\"Название\",\"logo\":\"assets/partners/file.png\"}",
+ "partners": [
+  {
+   "name": "Партнёр 1",
+   "logo": "https://i.ibb.co/BHz0GLXF/785-huge.png"
+  },
+  {
+   "name": "Партнёр 2",
+   "logo": "https://i.ibb.co/cK2WGywK/L-height.webp"
+  },
+  {
+   "name": "Gyproc",
+   "logo": "https://i.ibb.co/Tx25XsKh/Logo-menu-Gyproc-500x500-px-transparent-png.webp"
+  },
+  {
+   "name": "Knauf",
+   "logo": "https://i.ibb.co/pYk17Bj/Knauf-svg.webp"
+  },
+  {
+   "name": "Партнёр 5",
+   "logo": "https://sb52.ru/upload/iblock/c34/c342f9aebd4a0f8cf7506101d22c73ee.jpg"
+  },
+  {
+   "name": "Партнёр 6",
+   "logo": "https://images.openai.com/static-rsc-4/xZZ_l6A2u2ISg2p9_dYQ8k34kMnaeKJ0_d_KsdJCyqf9j_x2SfWhzqwUZq1VkNJoh-bI8mz31aoNQF6ISfOK8b28qrvtA1riQtBl7PXkRGtZ-8M5OBwj8ySqigcxn3D8ki2gvV49n4eE8iQB6W9v3w3YmDiTTvezVerm9RyLGSVEiU8-xJotLjJnIRQQjr5P?purpose=fullsize"
+  },
+  {
+   "name": "Партнёр 7",
+   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjgFPLnX4di6AgzKdqUgWNQOmCTgNsp8Qyw-0oi2zCBw&s=10"
+  },
+  {
+   "name": "Партнёр 8",
+   "logo": "https://images.openai.com/static-rsc-4/VZPBlMmfoKFDJEC5BCpgY8QkDLbOqcGI963qJB_HjGOdwyH1V8swul0b7xkJVAn27IwIn2fqK-iSOlmIKG27xULWPdgQfa6ICyfQCWHp1w5dw6W7-ZLtE33czyecsayZZnH0c7mNHKImBIAXIXb_Hn_xcNo7iRcDGSn7qJfbUQc9KioYyGMrhyY0sZbQSHP9?purpose=fullsize"
+  }
+ ]
+}
